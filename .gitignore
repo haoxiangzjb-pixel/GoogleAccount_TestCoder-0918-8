@@ -1,13 +1,9 @@
 ```
-# Generated from file changes
-# Protocol buffer files
-*.proto
-
-# Common build artifacts for protobuf
-*.pb.go
-*.pb.js
-*.pb.py
-*.pb.cc
-*.pb.h
-gen/
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
 ```
