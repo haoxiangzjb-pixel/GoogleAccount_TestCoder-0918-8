@@ -1,35 +1,29 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+*.o
+*.obj
+*.ali
+*.so
+*.a
+*.dll
+*.exe
+*.out
 
 # Dependencies
-.venv/
-venv/
-env/
-pip-log.txt
-pip-delete-this-directory.txt
+lib/
+obj/
+*.ali
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
