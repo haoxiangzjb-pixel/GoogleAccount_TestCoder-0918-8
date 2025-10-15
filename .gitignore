@@ -1,1 +1,7 @@
-(server_kjx92.js is a source file, so no .gitignore rules needed)
+```
+# Temporary files
+*.tmp
+
+# Generated files
+api_response_*.json
+```
