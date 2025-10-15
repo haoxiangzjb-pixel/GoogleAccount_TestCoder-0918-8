@@ -1,22 +1,10 @@
 ```
-# Temporary files
-*.tmp
-*~
+# GraphQL schema files
+*.graphql
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# If GraphQL code generation creates artifacts, ignore common output directories
+src/generated/
+generated/
+.graphqlrc.json
+.graphql.config.js
 ```
