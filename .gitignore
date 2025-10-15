@@ -1,27 +1,14 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
+# Compiled Scala files
+*.class
 
 # Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+target/
 
 # Editors
-.vscode/
 .idea/
+.vscode/
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
