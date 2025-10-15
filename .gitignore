@@ -1,22 +1,42 @@
-```powershell
-# PowerShell modules and profiles
-*-*.psm1
-*-*.psd1
-*-*.psc1
-*-*.pssc
-*-*.psrc
-*-*.ps1xml
+```ocaml
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
 
-# PowerShell execution logs
+# OCaml dependency directories
+_dbuild/
+.opam/
+esy.lock/
+node_modules/
+
+# Build directories
+_build/
+dist/
+lib/
+stublibs/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 *.log
-
-# Temporary files
 *.tmp
-*.temp
 
-# Environment specific
-.ps1env
-*.env
-*.env.local
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
 *.env.*
 ```
