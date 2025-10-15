@@ -1,10 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-.env.*
-
-# Configuration files (if they contain sensitive data)
-*config*.json
-server_config_*.json
-```
+Nothing should be ignored since the added files are Perl source code files (.pl) which are source files and should be tracked in version control.
