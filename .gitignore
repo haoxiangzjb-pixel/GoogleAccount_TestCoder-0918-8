@@ -1,1 +1,32 @@
-Nothing should be ignored in this case, as only a source code file (.java) was added without any build artifacts, dependencies, or temporary files.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+*.pdfsync
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+```
