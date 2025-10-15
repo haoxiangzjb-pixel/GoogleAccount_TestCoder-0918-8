@@ -1,44 +1,28 @@
 ```
-# Go build artifacts
+# Compiled and build artifacts
 *.o
-*.a
-*.so
+*.obj
 *.exe
 *.dll
+*.so
+*.a
 *.out
 
-# Go cache and modules
-go.mod
-go.sum
-*.mod
-*.sum
-vendor/
+# Dependencies
+.nimble/
+nimcache/
 
-# Build directories
-build/
-dist/
-target/
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Temp files
-*.tmp
-*.temp
 ```
