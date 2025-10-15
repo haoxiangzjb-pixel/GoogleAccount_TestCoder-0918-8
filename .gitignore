@@ -1,39 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Assembler/Assembly files build artifacts
-*.lst
-*.map
-*.hex
-*.bin
-*.exe
-*.dll
-*.so
-*.a
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
+# Build artifacts
+Makefile_*
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
