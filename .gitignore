@@ -1,35 +1,13 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+*.class
+target/
 
 # Dependencies
-.venv/
-venv/
-env/
-pip-log.txt
-pip-delete-this-directory.txt
+lib/
+libs/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Maven-specific
+.mvn/
+mvn/
 ```
