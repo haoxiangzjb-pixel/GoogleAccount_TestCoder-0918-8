@@ -1,10 +1,44 @@
 ```
-# GraphQL schema files
-*.graphql
+# Go build artifacts
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.out
 
-# If GraphQL code generation creates artifacts, ignore common output directories
-src/generated/
-generated/
-.graphqlrc.json
-.graphql.config.js
+# Go cache and modules
+go.mod
+go.sum
+*.mod
+*.sum
+vendor/
+
+# Build directories
+build/
+dist/
+target/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temp files
+*.tmp
+*.temp
 ```
