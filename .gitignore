@@ -1,13 +1,8 @@
 ```
-# Generated from file changes
-# Protocol buffer files
-*.proto
+# Output files
+*.txt
+*.log
 
-# Common build artifacts for protobuf
-*.pb.go
-*.pb.js
-*.pb.py
-*.pb.cc
-*.pb.h
-gen/
+# Package files
+*.deb
 ```
