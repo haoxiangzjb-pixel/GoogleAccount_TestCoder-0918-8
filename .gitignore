@@ -1,0 +1,22 @@
+```powershell
+# PowerShell modules and profiles
+*-*.psm1
+*-*.psd1
+*-*.psc1
+*-*.pssc
+*-*.psrc
+*-*.ps1xml
+
+# PowerShell execution logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment specific
+.ps1env
+*.env
+*.env.local
+*.env.*
+```
