@@ -1,11 +1,1 @@
-```
-# Ada build artifacts
-*.adb~
-*.ali
-*.o
-*.obj
-
-# Compiled binaries
-concurrent_messages
-parallel_tasks
-```
+(empty)
