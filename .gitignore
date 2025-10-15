@@ -1,1 +1,47 @@
-(empty)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+
+# Dependencies
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Haskell specific
+*.hi
+*.o
+dist-newstyle/
+.cabal-sandbox/
+cabal.project.local
+cabal.project.local~
+
+# System files
+.DS_Store
+Thumbs.db
+```
