@@ -1,1 +1,53 @@
-(server_kjx92.js is a source file, so no .gitignore rules needed)
+```gitignore
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Models and pickled files (if they are large/generated)
+*.pkl
+*.pickle
+*.model
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+```
