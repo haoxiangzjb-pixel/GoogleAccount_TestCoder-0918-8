@@ -1,32 +1,7 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fdb_latexmk
-*.fls
-*.xdv
-*.pdfsync
+```xml
+# XML files generated or temporary
+*.xml
 
-# Temporary files
-*.tmp
-*.bak
-*.backup
-*~
-
-# System files
-.DS_Store
-Thumbs.db
+# If XML files are build artifacts, ignore them
+# Otherwise, XML files should typically be versioned as source
 ```
