@@ -1,3 +1,35 @@
-(database_config.ini, random_filename.txt, z7i3tlt1on.ini are config/text files that should not be ignored)
+```
+# VBA and Excel related
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbs
 
-Nothing to output.
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
