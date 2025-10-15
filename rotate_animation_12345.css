@@ -1,0 +1,53 @@
+/* 旋转动画定义 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素类 */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 可选：添加一个带颜色变化的旋转动画 */
+@keyframes rotateWithColor {
+  0% {
+    transform: rotate(0deg);
+    background-color: #3498db;
+  }
+  25% {
+    background-color: #e74c3c;
+  }
+  50% {
+    background-color: #f39c12;
+  }
+  75% {
+    background-color: #2ecc71;
+  }
+  100% {
+    transform: rotate(360deg);
+    background-color: #3498db;
+  }
+}
+
+.rotating-color-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotateWithColor 4s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
