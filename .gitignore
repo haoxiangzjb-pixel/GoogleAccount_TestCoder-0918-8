@@ -1,18 +1,50 @@
 ```
-# VBA/Office files
-*.bas
-*.vba
-*.vbs
-*.bas~
-*.vba~
-*.tmp
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.o
 
-# Backup and temporary files
-*.tmp
-*.bak
-*.backup
-~$*
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.cache
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
