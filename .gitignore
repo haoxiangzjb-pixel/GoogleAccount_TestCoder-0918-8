@@ -1,50 +1,40 @@
-```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-*.pdb
-*.ilk
-*.exp
-*.lib
-*.o
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+```gitignore
+# Python
 __pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+python/
+venv/
+env/
+ENV/
+.venv/
+.env/
+.env.local
+.env.
+*.env
+*.env.*
+.envrc
+.ENV
+.venv.bak/
+.venv/
+.ENV/
+.env.bak/
 .pytest_cache/
-
-# Logs and temp files
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+.nox/
+.tox/
+.cover/
+*.cover
+coverage.xml
 *.log
 *.tmp
 *.swp
 *.swo
-*.bak
-*.cache
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
 .DS_Store
 Thumbs.db
 ```
