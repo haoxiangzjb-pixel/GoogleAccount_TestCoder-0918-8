@@ -1,31 +1,24 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs
-*.dyn_o
-*.dyn_hi
-
-# Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
-cabal/
-.hie/
-
-# Logs and temp files
+# Jenkins artifacts
 *.log
 *.tmp
 *.swp
 
-# Editors
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
 ```
