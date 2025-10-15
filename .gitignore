@@ -1,13 +1,8 @@
 ```
-# Compiled and build artifacts
-*.class
-target/
-
-# Dependencies
-lib/
-libs/
-
-# Maven-specific
-.mvn/
-mvn/
+# R-specific ignores
+*.Rhistory
+*.RData
+*.rds
+*.Rproj.user/
+.Rproj.user/
 ```
