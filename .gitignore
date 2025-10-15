@@ -1,7 +1,25 @@
 ```
-# Temporary files
-*.tmp
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-# Generated files
-api_response_*.json
+# Dependencies
+cabal-dist/
+dist/
+dist-newstyle/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
