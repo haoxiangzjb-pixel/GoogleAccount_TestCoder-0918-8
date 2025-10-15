@@ -1,15 +1,14 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
+*.out
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+julia-*/
+zig*/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -25,11 +24,29 @@ __pycache__/
 .vscode/
 .idea/
 
-# Build directories
-build/
-dist/
-target/
-.gradle/
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+
+# Node.js specific
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
 
 # Compressed files
 *.zip
