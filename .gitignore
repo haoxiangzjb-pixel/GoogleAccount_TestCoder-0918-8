@@ -1,1 +1,23 @@
-Nothing to ignore - only a Ruby source file was added.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+
+# Dependencies
+target/
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Test files (if they follow naming patterns)
+*Test*.java
+```
