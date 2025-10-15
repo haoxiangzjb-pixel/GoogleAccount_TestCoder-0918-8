@@ -1,3 +1,36 @@
-(date_time_5141.ps1 is a PowerShell script file, which is a source code file, so no .gitignore rules needed)
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-(empty - output nothing)
+# Dependencies
+.venv/
+venv/
+pip-wheel-metadata/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.whl
+```
