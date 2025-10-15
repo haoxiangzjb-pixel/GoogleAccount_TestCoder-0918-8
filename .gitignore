@@ -1,1 +1,44 @@
-Nothing should be ignored in this case. The added file `hello_1.asm` is an assembly source code file, which should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that need to be ignored.
+```
+# Compiled Haskell files
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+
+# Cabal and Stack build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal.sandbox.config
+.stack-work/
+
+# GHCi files
+.hpc/
+.hsenv
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage and test files
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
