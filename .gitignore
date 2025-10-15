@@ -1,4 +1,31 @@
 ```
-# Temporary shell scripts
-*.sh
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+*.dyn_o
+*.dyn_hi
+
+# Dependencies
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
+cabal/
+.hie/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
