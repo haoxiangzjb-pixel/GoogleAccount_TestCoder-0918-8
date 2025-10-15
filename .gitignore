@@ -1,13 +1,1 @@
-```
-# Shell script backup/temp files
-*.sh~
-*~
-ffb652c3f336ac10.sh
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-```
+(empty)
