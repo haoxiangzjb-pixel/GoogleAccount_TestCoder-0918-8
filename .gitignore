@@ -1,0 +1,13 @@
+```
+# Generated from file changes
+# Protocol buffer files
+*.proto
+
+# Common build artifacts for protobuf
+*.pb.go
+*.pb.js
+*.pb.py
+*.pb.cc
+*.pb.h
+gen/
+```
