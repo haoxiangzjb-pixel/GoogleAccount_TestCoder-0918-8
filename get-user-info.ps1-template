@@ -1,0 +1,34 @@
+# PowerShell script to get current user information
+Write-Host "Getting current user information..."
+
+# Get current user details
+$currentPrincipal = [System.Security.Principal.WindowsIdentity]::GetCurrent()
+$currentUsername = $currentPrincipal.Name
+$currentUserId = $currentPrincipal.User
+
+# Alternative method using environment variables
+$username = $env:USERNAME
+$userdomain = $env:USERDOMAIN
+$computername = $env:COMPUTERNAME
+
+# Display user information
+Write-Host "User Information:"
+Write-Host "-----------------"
+Write-Host "Username: $username"
+Write-Host "User Domain: $userdomain"
+Write-Host "Computer Name: $computername"
+Write-Host "Full User Identity: $currentUsername"
+Write-Host "User ID: $currentUserId"
+
+# Create a custom object with user information
+$userInfo = New-Object PSObject -Property @{
+    Username = $username
+    UserDomain = $userdomain
+    ComputerName = $computername
+    FullIdentity = $currentUsername
+    UserId = $currentUserId
+    Timestamp = Get-Date
+}
+
+# Output the user information object
+$userInfo
