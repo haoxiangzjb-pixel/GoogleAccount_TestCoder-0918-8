@@ -1,26 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(red_div_styles.css is a source file, so no .gitignore rules needed)
 
-# Dependencies
-.Packages/
-*.swiftpm/
-build/
+```gitignore
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.xcodeproj/
-*.xcworkspace/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
