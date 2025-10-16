@@ -1,9 +1,34 @@
 ```
-# PowerShell script temporary files
-*.ps1
+# Julia specific
+*.ji
+*.jl.cov
+*.jl.mem
+.julia/
 
-# If these are temporary/garbage files, ignore them
-08a0d8741ebeb5df.ps1
-3067022bb3c5d8c5.ps1
-54fbdc6a7daefd60.ps1
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+.julia/
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
