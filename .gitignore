@@ -1,3 +1,38 @@
-(database_config.ini, random_filename.txt, z7i3tlt1on.ini are config/text files that should not be ignored)
+```powershell
+# PowerShell specific
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.clixml
+*.syn
+*.msh
+*.msh1
+*.msh2
+*.mshxml
+*.msh1xml
+*.msh2xml
 
-Nothing to output.
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+```
