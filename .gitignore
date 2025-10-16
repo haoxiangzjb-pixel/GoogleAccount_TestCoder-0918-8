@@ -1,7 +1,43 @@
 ```
-# Temporary files
+# Compiled files
+*.class
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 *.tmp
 
-# Generated HTML files
-*.html
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
