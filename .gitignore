@@ -1,1 +1,29 @@
-Nothing should be ignored since the added files are Perl source code files (.pl) which are source files and should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.swp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
