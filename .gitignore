@@ -1,5 +1,24 @@
 ```
-# Generated from added file: 28b2e050a9baefe4.thrift
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present - no ignores needed
+# Jenkins artifacts
+build/
+target/
+dist/
+out/
+
+# Logs
+*.log
+junit/
+test-results/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies (if any build tools are used)
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
 ```
