@@ -1,1 +1,1 @@
-(redis_script_12345.py is a source code file, so no .gitignore rules needed)
+Nothing should be ignored in this case, as only a Python source file (`flask_app_78945.py`) was added without any build artifacts, dependencies, or temporary files.
