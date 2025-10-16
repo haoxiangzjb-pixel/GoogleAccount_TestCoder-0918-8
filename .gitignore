@@ -1,7 +1,1 @@
-```
-# Temporary files
-*.tmp
-
-# Generated files
-api_response_*.json
-```
+Nothing needs to be ignored in this case - the change list contains only a single Python source file (.py) which is a source code file and should not be ignored.
