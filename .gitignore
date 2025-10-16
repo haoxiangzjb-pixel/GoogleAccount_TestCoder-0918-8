@@ -1,10 +1,35 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
 
-# Configuration files (if they contain sensitive data)
-*config*.json
-server_config_*.json
+# LaTeX temporary files
+*.tmp
+*.bak
+*.backup
+
+# Additional LaTeX build directories
+_build/
+build/
+_dist/
+dist/
+_output/
+output/
 ```
