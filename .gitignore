@@ -1,35 +1,3 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
-*.exe
-
-# Dependencies
-*.m
-*.mat
-*.fig
-*.slx
-*.mdl
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# MATLAB specific
-simulink/
-slprj/
+node_modules/
 ```
