@@ -1,34 +1,11 @@
 ```
-# Ruby specific
-*.rb~
-*.rbc
-.bundle/
-.ruby-version
-.rubocop.yml
-.rubycritic/
-.coverage/
-.rspec_results
+# Temporary files
+*.tmp
+tmp.*
 
-# Dependencies
-vendor/bundle/
-lib/bundler/man/
+# XML backup files
+*.xml~
 
 # Logs
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
 ```
