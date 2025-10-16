@@ -1,1 +1,41 @@
-Nothing should be ignored in this case, as the only change is adding a README file which is a source/config file.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# PowerShell and Python specific
+*.ps1xml
+*.pyd
+*.pyo
+*.pyc
+*.py~
+*.py.class
+*.py.obj
+*.py.out
+*.py.dll
+*.py.so
+*.py.a
+*.py.o
+*.py.obj
+*.py.out
+```
