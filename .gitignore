@@ -1,7 +1,25 @@
-```xml
-# XML files generated or temporary
-*.xml
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# If XML files are build artifacts, ignore them
-# Otherwise, XML files should typically be versioned as source
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
