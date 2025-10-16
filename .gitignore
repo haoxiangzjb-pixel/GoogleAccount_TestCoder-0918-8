@@ -1,5 +1,44 @@
-(button-shadow-style.css is a source file, so no .gitignore content is needed)
+```
+# Compiled files
+*.hi
+*.o
+*.so
+*.dyn_o
+*.dyn_hi
 
-```gitignore
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+cabal-dev/
+*.cabal/packages/
 
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+target/
+build/
 ```
