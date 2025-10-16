@@ -1,1 +1,57 @@
-(redis_script_12345.py is a source code file, so no .gitignore rules needed)
+```
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.egg-info/
+.installed.cfg
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.coverage/
+htmlcov/
+.landscape.yaml
+.isort.dict
+.pyre/
+.pytype/
+cython_debug/
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```
