@@ -1,1 +1,50 @@
-Nothing to output - the added file 'matrix_mult_pg9r7qhj.py' is a source code file and should not be ignored.
+```fsharp
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build outputs
+bin/
+obj/
+out/
+target/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
