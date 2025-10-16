@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes. The added files (`create_random_memory_script.sh` and `memory_check.sh`) are shell script source files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
+
+# Dependencies
+*.m
+*.mat
+*.fig
+*.slx
+*.mdl
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB specific
+simulink/
+slprj/
+```
