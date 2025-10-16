@@ -1,22 +1,31 @@
-```powershell
-# PowerShell modules and profiles
-*-*.psm1
-*-*.psd1
-*-*.psc1
-*-*.pssc
-*-*.psrc
-*-*.ps1xml
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# PowerShell execution logs
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
+*.swp
 
-# Environment specific
-.ps1env
-*.env
-*.env.local
+# Environment
+.env
+.env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Distribution and build directories
+dist/
+build/
+target/
 ```
