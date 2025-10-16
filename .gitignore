@@ -1,1 +1,1 @@
-(empty)
+Nothing should be ignored based on the provided file changes. The only added file is a source code file (HelloScala.scala) which should not be ignored.
