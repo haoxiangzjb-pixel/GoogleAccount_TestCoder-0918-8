@@ -1,38 +1,51 @@
 ```
-# Jenkins artifacts
-*.jpi
-*.hpi
-*.war
-.jenkins
-target/
+# Dependencies
+node_modules/
 
-# Logs
-*.log
-*.out
+# Build artifacts
+dist/
+build/
+*.js
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-build/
-dist/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Compiled
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache
+.mypy_cache/
+.pytest_cache/
+.gradle/
+target/
 
 # System
 .DS_Store
