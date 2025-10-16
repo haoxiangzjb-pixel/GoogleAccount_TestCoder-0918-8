@@ -1,0 +1,5 @@
+with Ada.Text_IO;
+procedure $(basename $random_name .adb) is
+begin
+   Ada.Text_IO.Put_Line ('Hello, World!');
+end $(basename $random_name .adb);
