@@ -1,1 +1,9 @@
-Nothing should be ignored in this case, as only a single Java source file was added without any build artifacts, dependencies, or temporary files.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*.toml
+```
