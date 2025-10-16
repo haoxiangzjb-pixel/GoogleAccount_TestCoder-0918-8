@@ -1,40 +1,29 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-python/
-venv/
-env/
-ENV/
-.venv/
-.env/
-.env.local
-.env.
-*.env
-*.env.*
-.envrc
-.ENV
-.venv.bak/
-.venv/
-.ENV/
-.env.bak/
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-.coverage.*
-.nox/
-.tox/
-.cover/
-*.cover
-coverage.xml
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
