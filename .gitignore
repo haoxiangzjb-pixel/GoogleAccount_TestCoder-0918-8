@@ -1,5 +1,16 @@
 ```
-# Generated from added file: 28b2e050a9baefe4.thrift
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present - no ignores needed
+# Thrift generated files
+*.py
+*.js
+*.java
+*.go
+*.cpp
+*.rb
+*.php
+*.m
+*.d
+*.html
+*.md
+*.txt
+gen-*/
 ```
