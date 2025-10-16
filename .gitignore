@@ -1,1 +1,22 @@
-(user_orders_join_query_20251015.sql is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# VBA files - assuming these are source files, not ignoring them
+# Only ignoring common VBA-related temporary files if any
+
+# Common temp files
+*.tmp
+*.temp
+*.log
+
+# Backup files
+*.bak
+*.~*
+*~
+
+# Editor swap files
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
