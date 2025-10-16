@@ -1,5 +1,15 @@
 ```
-# SQL query files - assuming these are source files, not ignoring them
-# The added SQL files (MfWBfSfi2h.sql, query_users_over_18.sql, random_query.sql) 
-# appear to be source/query files and should be tracked
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
