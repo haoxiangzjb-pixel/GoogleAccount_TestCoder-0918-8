@@ -1,23 +1,11 @@
 ```
-# Temporary PHP files
-*.tmp.php
-*.bak.php
+# Compiled and build artifacts
+*.pl~
 
-# Environment and local config
-.env
-.env.local
-.env.*
+# Temp files
+*.tmp
+*.swp
 
 # Logs
 *.log
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
 ```
