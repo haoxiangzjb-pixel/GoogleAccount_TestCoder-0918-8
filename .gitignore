@@ -1,1 +1,4 @@
-(redis_script_12345.py is a source code file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.cr
+```
