@@ -1,34 +1,13 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.so
-*.a
-*.dll
-*.exe
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
-*.swp
+*.temp
+tmp.*
 
-# Editors
-.vscode/
-.idea/
-
-# System files
+#System files
 .DS_Store
 Thumbs.db
+
+#Logs
+*.log
 ```
