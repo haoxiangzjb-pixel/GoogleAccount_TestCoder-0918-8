@@ -1,49 +1,106 @@
 ```
-# Environment
+# Julia build artifacts and dependencies
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.jl.lib
+*.jl.exp
+*.jl.pdb
+*.jl.map
+*.jl.debug
+*.jl.profile
+*.jl.trace
+*.jl.coverage
+*.jl.lcov
+*.jl.info
+*.jl.gcda
+*.jl.gcno
+*.jl.gcov
+*.jl.profraw
+*.jl.profdata
+*.jl.symbols
+*.jl.sym
+*.jl.map
+*.jl.debug
+*.jl.profile
+*.jl.trace
+*.jl.coverage
+*.jl.lcov
+*.jl.info
+*.jl.gcda
+*.jl.gcno
+*.jl.gcov
+*.jl.profraw
+*.jl.profdata
+*.jl.symbols
+*.jl.sym
+
+# Julia package manager
+.julia/
+.JuliaProject.toml
+.JuliaManifest.toml
+.JuliaProject
+.JuliaManifest
+
+# Julia build and cache directories
+build/
+dist/
+lib/
+bin/
+tmp/
+temp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# General build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.a
+*.lib
+*.dylib
+*.jar
+*.war
+*.ear
+*.class
+*.jar
+*.war
+*.ear
+*.class
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 .env.*
 
-# Logs
-*.log
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
+*.tmp
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Coverage
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
+*.profraw
+*.profdata
 
 # Compressed files
 *.zip
