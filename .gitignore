@@ -1,15 +1,33 @@
-```
-# Compiled Java class files
-*.class
+```r
+# R-specific files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rprofile
+.Rbuildignore
+
+# Compiled files
+*.o
+*.so
+*.dll
+*.dylib
 
 # Dependencies
-target/
-build/
+.Rpackages/
+renv/
+packrat/
 
-# IDE
-.idea/
-.vscode/
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.Renviron
+.Rprofile
+
+# Editors
+.Rproj
 ```
