@@ -1,52 +1,56 @@
 ```
-# Docker related
-Dockerfile.*
+# Configuration and YAML files
+*.yml
+*.yaml
 
-# Logs and temp files
-*.log
+# Backup and temporary files
+*~
 *.tmp
+*.bak
 *.swp
 
-# Environment
+# Log files
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+*.swo
+*.swp
 
 # OS generated files
 .DS_Store
 Thumbs.db
 
-# Compiled files
+# Build artifacts and dependencies (if any)
+dist/
+build/
+target/
+node_modules/
+__pycache__/
 *.pyc
+*.pyo
+*.pyd
 *.class
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
-*.out
+*.so
+*.dll
+*.exe
+*.a
+*.lib
 
-# Coverage
+# Coverage and testing
+.coverage
 coverage/
 htmlcov/
-.coverage
+.pytest_cache/
+.mypy_cache/
 
 # Compressed files
 *.zip
