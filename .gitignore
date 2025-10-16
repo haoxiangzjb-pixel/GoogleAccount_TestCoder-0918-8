@@ -1,1 +1,35 @@
-Nothing should be ignored in this case. The added file `hello_1.asm` is an assembly source code file, which should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that need to be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.plist
+*.prof
+cover.out
+```
