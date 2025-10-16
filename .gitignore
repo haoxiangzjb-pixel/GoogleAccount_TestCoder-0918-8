@@ -1,42 +1,36 @@
-```python
+```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
+*.o
+*.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
+target/
+.libs/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-.mypy_cache/
-.pytest_cache/
-.tox/
-.coverage
-nosetests.xml
+# Scala-specific
+*.jar
+*.war
+*.class
+.DS_Store
 ```
