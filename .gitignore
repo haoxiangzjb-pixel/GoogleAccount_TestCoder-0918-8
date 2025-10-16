@@ -1,5 +1,29 @@
 ```
-# Compiled and build artifacts
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.go
+*.thrift.cpp
+*.thrift.cs
+*.thrift.perl
+*.thrift.d
+*.thrift.js
+*.thrift.st
+*.thrift.erl
+*.thrift.coffee
+*.thrift.swift
+*.thrift.scala
+*.thrift.rs
+*.thrift.ts
+
+# Common build artifacts
 *.o
 *.obj
 *.exe
@@ -9,20 +33,60 @@
 *.out
 
 # Dependencies
-.nimble/
-nimcache/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# Environment
+# System files
+.DS_Store
+Thumbs.db
 .env
 .env.local
 *.env.*
+
+# Logs and coverage
+*.log
+coverage/
+htmlcov/
+.coverage
+
+# Distribution files
+dist/
+build/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
