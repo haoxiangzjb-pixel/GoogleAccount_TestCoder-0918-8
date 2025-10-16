@@ -1,48 +1,15 @@
 ```
-# Compiled and build artifacts
-*.class
-*.pyc
-__pycache__/
-*.o
-*.obj
-
-# Dependencies
-venv/
-.venv/
-target/
-.gradle/
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Scala specific
-*.class
-*.jar
-*.war
-*.ear
-.DS_Store
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
