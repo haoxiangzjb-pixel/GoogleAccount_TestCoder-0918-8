@@ -1,0 +1,46 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+# Check if filename is provided
+if (@ARGV != 1) {
+    print "Usage: $0 <filename>\n";
+    exit 1;
+}
+
+my $filename = $ARGV[0];
+
+# Check if file exists
+unless (-e $filename) {
+    print "Error: File '$filename' does not exist.\n";
+    exit 1;
+}
+
+# Open the file
+open(my $fh, '<', $filename) or die "Could not open file '$filename': $!";
+
+# Hash to store word frequencies
+my %word_count;
+
+# Read file line by line
+while (my $line = <$fh>) {
+    # Convert to lowercase and extract words (alphanumeric characters)
+    $line = lc($line);
+    while ($line =~ /(\w+)/g) {
+        my $word = $1;
+        $word_count{$word}++;
+    }
+}
+
+# Close the file
+close($fh);
+
+# Print word frequencies in descending order of count
+print "Word frequencies in '$filename':\n";
+print "Word\t\tCount\n";
+print "-" x 20 . "\n";
+
+# Sort by count (descending) then by word (ascending) for consistent output
+for my $word (sort { $word_count{$b} <=> $word_count{$a} || $a cmp $b } keys %word_count) {
+    printf "%-15s %d\n", $word, $word_count{$word};
+}
