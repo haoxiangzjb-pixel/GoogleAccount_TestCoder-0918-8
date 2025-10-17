@@ -1,16 +1,23 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled Java files
+*.class
+
+# Gradle build artifacts
+build/
+.gradle/
+*.gradle.kts.swp
 
 # Dependencies
-.venv/
+node_modules/
 venv/
-pip-wheel-metadata/
-*.egg-info/
+.venv/
+__pycache__/
+*.pyc
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment files
 .env
@@ -20,17 +27,13 @@ pip-wheel-metadata/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Coverage reports
-.coverage
 coverage/
 htmlcov/
+*.coverage
 
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.whl
+# System files
+.DS_Store
+Thumbs.db
 ```
