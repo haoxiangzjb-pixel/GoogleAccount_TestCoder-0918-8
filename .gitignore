@@ -1,4 +1,6 @@
 ```
-# Docker
-docker-compose-*.yml
+# JSON files that appear to be temporary or generated
+*.json
+# Specific UUID-named JSON file
+2a06f48d-2b98-4789-b12a-a9c899394ac4.json
 ```
