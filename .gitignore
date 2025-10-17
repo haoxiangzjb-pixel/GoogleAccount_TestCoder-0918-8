@@ -1,10 +1,13 @@
 ```
-# GraphQL schema files
-*.graphql
+# Temporary shell scripts
+*.sh~
 
-# If GraphQL code generation creates artifacts, ignore common output directories
-src/generated/
-generated/
-.graphqlrc.json
-.graphql.config.js
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
