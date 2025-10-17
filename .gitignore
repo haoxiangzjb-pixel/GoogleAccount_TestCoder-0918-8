@@ -1,35 +1,7 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
+# Executable files
+max_finder
 
-# LaTeX temporary files
-*.tmp
-*.bak
-*.backup
-
-# Additional LaTeX build directories
-_build/
-build/
-_dist/
-dist/
-_output/
-output/
+# Text result files
+*.txt
 ```
