@@ -1,53 +1,23 @@
 ```
-# Compiled Java class files
+# Compiled and build artifacts
 *.class
+*.groovy.class
 
-# Dependencies and build artifacts
-target/
+# Dependencies
+.gradle/
 build/
-dist/
-
-# Virtual environments
-.venv/
-venv/
-node_modules/
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
 .idea/
 *.swp
-*.swo
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Gradle
-.gradle/
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
+# Environment
+.env
+.env.local
+*.env.*
 ```
