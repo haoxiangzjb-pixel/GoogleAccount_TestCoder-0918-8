@@ -1,11 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-
-# Build artifacts
-Makefile_*
-
-# Logs
-*.log
-```
+(circle_area_17606.lua)
