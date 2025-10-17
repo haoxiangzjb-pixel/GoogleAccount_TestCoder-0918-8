@@ -1,38 +1,81 @@
-```gitignore
-# Python
-__pycache__/
+```
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
 venv/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Logs
-*.log
-
-# Environment
 .env
 .env.local
 .env.*
-!.env.example
 
-# Editor
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
 
-# OS
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
-```
 
-Wait, let me reconsider. The only added file is `mysql_select_ljcis0wz.py` which is a Python source file. There are no build artifacts, dependency directories, or temporary files in the changes. According to rule 6, if the change list contains only source files and no build artifacts, dependencies, or temp files, the output should be empty.
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-```gitignore
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 
+# Testing
+.mypy_cache/
+.pytest_cache/
+coverage.xml
+*.gcda
+*.gcno
+
+# Gradle
+.gradle/
+build/
+
+# Other common ignores
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 ```
