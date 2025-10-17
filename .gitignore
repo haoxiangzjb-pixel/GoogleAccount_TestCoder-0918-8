@@ -1,13 +1,15 @@
 ```
-# Assembly build artifacts
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
 
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 ```
