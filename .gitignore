@@ -1,6 +1,12 @@
 ```
-# GraphQL files
-*.graphql
+# Protobuf generated files
+*.pb.go
+*.pb.py
+*.pb.js
+*.pb.ts
+*_pb2.py
+*_pb2_grpc.py
+*.proto.bak
 
 # Compiled and build artifacts
 *.pyc
@@ -8,10 +14,10 @@ __pycache__/
 *.o
 *.obj
 *.class
+*.exe
 *.dll
 *.so
 *.a
-*.exe
 *.out
 
 # Dependencies
@@ -20,13 +26,18 @@ venv/
 .venv/
 .env
 .env.local
-.env.*
+*.env.*
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
@@ -40,20 +51,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
 
 # Compressed files
 *.zip
