@@ -1,5 +1,4 @@
-```powershell
-# PowerShell script backups/temps
-*.ps1~
-*~
+```
+# Compiled and build artifacts
+*.fs
 ```
