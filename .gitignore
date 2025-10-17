@@ -1,44 +1,36 @@
 ```
-# Compiled Haskell files
+# Compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
 *.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
+*.obj
 
-# Cabal and Stack build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal.sandbox.config
-.stack-work/
+# Build artifacts
+_dbuild/
+_build/
+*.native
+*.byte
+*.run
 
-# GHCi files
-.hpc/
-.hsenv
+# Dependencies
+.opam/
+esy.lock/
 
-# Editor/IDE files
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Logs and temp files
+*.log
 *.tmp
 
-# Logs
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
-
-# Coverage and test files
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
 ```
