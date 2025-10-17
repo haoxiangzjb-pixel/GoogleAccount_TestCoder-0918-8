@@ -1,48 +1,65 @@
 ```
-# Kotlin/Gradle build artifacts
-kotlinc/
-build/
-.libs/
-*.class
-*.jar
-*.war
-*.ear
-*.klib
-
-# Gradle
-.gradle/
-build/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*~
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Environment variables
+# Environment files
 .env
 .env.local
 *.env.*
 
-# IDE specific
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
 
-# Test and coverage
-coverage/
-htmlcov/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+python/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build artifacts
+*.o
+*.obj
+*.out
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.virtualenv/
+.env/
+mypy_cache/
+.pytest_cache/
 .coverage
-*.gcda
-*.gcno
+htmlcov/
+coverage/
+julia-*/
+zig*/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+*.swp
+*.swo
 
 # Compressed files
 *.zip
