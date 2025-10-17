@@ -1,1 +1,34 @@
-Nothing should be ignored based on the provided file changes. The added file 'sine_plot_edg1no84.m' is a source code file (MATLAB/Octave script) and does not fall into any of the categories that should be ignored.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
+.DS_Store
+Thumbs.db
+```
