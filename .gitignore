@@ -1,63 +1,37 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build outputs
-dist/
-build/
-target/
-*.tar
-*.zip
-*.gz
-*.tar.gz
-
-# Logs
+# LaTeX auxiliary files
+*.aux
 *.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+*.bcf
+*.run.xml
+*.snm
+*.nav
+*.vrb
+*.out.ps
+*.out.pdf
 
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temporary files
 *.tmp
+*.temp
+*~
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-
-# Dart/Flutter specific
-.dart_tool/
-.packages
-.pub/
-build/
-*.g.dart
-
 ```
