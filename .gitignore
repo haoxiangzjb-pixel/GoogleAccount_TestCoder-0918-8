@@ -1,46 +1,22 @@
 ```
-# Compiled and build artifacts
-*.m
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.log
+# PowerShell session files
+*.ps1
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Editors
+.vscode/
+.idea/
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.noserc
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
