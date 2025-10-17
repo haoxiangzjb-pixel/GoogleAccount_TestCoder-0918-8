@@ -1,23 +1,12 @@
 ```
-# PowerShell related
-*.ps1
-!*.ps1-template
+# Jenkins-related files
+Jenkinsfile
 
-# Temporary and generated files
-*.tmp
-*.temp
-*.log
-
-# Environment and config files
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# If this is a Jenkins project, we might want to ignore build artifacts
+# but since only Jenkinsfile was added and no build artifacts detected,
+# we don't need additional ignores for this specific change
 ```
+
+Wait, let me reconsider - only a Jenkinsfile was added, which is a source/config file, not a build artifact or dependency. Following rule #6, since only source/config files were added and no build artifacts, dependencies, or temp files exist in the change list, the output should be empty.
+
+(empty - output nothing)
