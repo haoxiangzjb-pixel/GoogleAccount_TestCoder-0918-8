@@ -1,0 +1,24 @@
+def lambda_handler(event, context):
+    """
+    AWS Lambda function that returns a success message.
+    
+    Parameters:
+    event (dict): The event object passed to the Lambda function.
+    context (object): The context object passed to the Lambda function.
+    
+    Returns:
+    dict: A dictionary containing the status code and success message.
+    """
+    # Create a success response
+    response = {
+        'statusCode': 200,
+        'headers': {
+            'Content-Type': 'application/json'
+        },
+        'body': {
+            'message': 'Success! The Lambda function executed successfully.',
+            'status': 'success'
+        }
+    }
+    
+    return response

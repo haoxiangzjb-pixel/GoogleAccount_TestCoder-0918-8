@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files (django_view.py, hdqsris9l2.py, random_filename.txt) are source code and text files that should be tracked in version control.
+(lambda_function_success.py is a source file, so no .gitignore rules needed)
