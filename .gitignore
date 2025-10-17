@@ -1,41 +1,48 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
+*.out
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.venv/
-venv/
+target/
+lib/
+project/target/
+**/project/target/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.iml
+*.iws
+*.ipr
 
-# PowerShell and Python specific
-*.ps1xml
-*.pyd
-*.pyo
-*.pyc
-*.py~
-*.py.class
-*.py.obj
-*.py.out
-*.py.dll
-*.py.so
-*.py.a
-*.py.o
-*.py.obj
-*.py.out
+# System files
+.DS_Store
+Thumbs.db
+
+# Scala specific
+*.tasty
+*.jar
+*.class
+*.log
+.bsp/
+metals.sbt
+project/project/
+**/project/project/
+target/
+**/target/
 ```
