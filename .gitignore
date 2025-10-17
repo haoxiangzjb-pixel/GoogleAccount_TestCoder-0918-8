@@ -1,4 +1,32 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+obj/
+bin/
+out/
+
+# Dependencies
+packages/
+lib/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vs/
+.vshost/
+.ReSharper/
+.vscode/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
 ```
