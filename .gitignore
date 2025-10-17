@@ -1,39 +1,46 @@
 ```
-# Compiled and build artifacts
+# Go build artifacts
 *.o
-*.obj
-*.out
-
-# Assembler/Assembly files build artifacts
-*.lst
-*.map
-*.hex
-*.bin
+*.a
+*.so
 *.exe
 *.dll
-*.so
-*.a
+*.out
+
+# Go cache and build directories
+go.sum
+*.mod
+*.mod~
+*.info
+
+# Dependencies
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
-# Coverage and testing
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# System files
-.DS_Store
-Thumbs.db
+# Build artifacts
+dist/
+build/
+target/
 ```
