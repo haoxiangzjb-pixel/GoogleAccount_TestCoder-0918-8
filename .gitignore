@@ -1,1 +1,46 @@
-(empty)
+```
+# Compiled and build artifacts
+*.m
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+*.jl.cov
+*.jl.log
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.noserc
+```
