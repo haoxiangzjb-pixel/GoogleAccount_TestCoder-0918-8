@@ -1,12 +1,6 @@
+(randomScript_1760683202.groovy is a generated script file with timestamp, likely a temporary or auto-generated file that should be ignored)
+
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Generated/Temporary scripts
+randomScript_*.groovy
 ```
