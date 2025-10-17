@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added file `adder_4bit.v` is a source code file (Verilog file) and there are no build artifacts, dependencies, or temporary files in the changes.
+```toml
+# Configuration file
+16pFt81OsW.toml
+```
