@@ -1,38 +1,51 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
+```
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+bin/
+obj/
+Debug/
+Release/
+
+# Dependencies
+packages/
+node_modules/
 venv/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
+__pycache__/
+*.egg-info/
+.Python/
+.pytest_cache/
+.mypy_cache/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
-!.env.example
+*.env.*
 
-# Editor
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+*.userprefs
+*.user
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
-```
 
-Wait, let me reconsider. The only added file is `mysql_select_ljcis0wz.py` which is a Python source file. There are no build artifacts, dependency directories, or temporary files in the changes. According to rule 6, if the change list contains only source files and no build artifacts, dependencies, or temp files, the output should be empty.
-
-```gitignore
-
+# Build outputs
+dist/
+build/
+target/
+out/
 ```
