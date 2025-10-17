@@ -1,14 +1,11 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Compiled files
+*.class
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -25,18 +22,21 @@ node_modules/
 .idea/
 
 # Coverage
-.coverage
 coverage/
 htmlcov/
+.coverage
 
-# Python specific
-*.py[cod]
-*$py.class
-*.so
-.Python
-*.pyc
-*.pyo
-*.pyd
-.pytest_cache/
+# Build directories
+dist/
+build/
+target/
+node_modules/
+
+# Python cache
 .mypy_cache/
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
