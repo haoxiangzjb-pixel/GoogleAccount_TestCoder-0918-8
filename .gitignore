@@ -1,4 +1,10 @@
 ```
+# Shaders
+*.fs
+*.vs
+*.gs
+*.shader
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
@@ -7,30 +13,25 @@ __pycache__/
 *.exe
 *.dll
 *.so
-*.a
+*.class
 *.out
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Build directories
 dist/
 build/
 target/
 .gradle/
+.cargo/
 .mypy_cache/
 .pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-.env.*
 
 # Editors
 .vscode/
@@ -38,14 +39,22 @@ target/
 *.swp
 *.swo
 
-# System files
+# System
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Temp files
+*.tmp
+*.temp
+*.bak
 
 # Compressed files
 *.zip
