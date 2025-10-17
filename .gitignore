@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file 'gbjix1rEfWJz.swift' is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.plc
+*.plx
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+```
