@@ -1,23 +1,8 @@
 ```
-# Compiled and build artifacts
-*.solc
-*.abi
-*.bin
-*.json
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.temp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Generated HTML files
+form_*.html
 ```
