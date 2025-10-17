@@ -1,19 +1,9 @@
 ```
-# Jenkins artifacts
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration files
+*.ini
 ```
