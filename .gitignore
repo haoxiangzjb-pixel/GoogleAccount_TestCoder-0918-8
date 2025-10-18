@@ -1,50 +1,31 @@
 ```
-# XML files (generated/config files)
-*.xml
+# Elixir/Mix specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+deps/
 
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Logs
+*.log
+log/
+
+# Temporary files
+tmp/
+*.tmp
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
-dist/
-build/
-target/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
