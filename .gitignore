@@ -1,37 +1,39 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Assembly files build artifacts
+*.o
+*.obj
+*.out
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Common build directories
+build/
+dist/
+target/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 .coverage
 coverage/
 htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-.Python
-.pytest_cache/
-.mypy_cache/
+.julia/
+.zig/
 ```
