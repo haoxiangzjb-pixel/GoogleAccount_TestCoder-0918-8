@@ -1,9 +1,29 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+```gitignore
+# R build artifacts and temporary files
+.Rproj.user/
+.Rhistory
+.Rdata
+.Rds
+.rds
+*.RData
+*.Rds
 
-# Configuration files that might contain sensitive data
-*.toml
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
