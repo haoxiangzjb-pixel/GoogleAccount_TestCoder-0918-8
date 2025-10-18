@@ -1,21 +1,30 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jlcov
+*.cov
 
 # Dependencies
-node_modules/
+.julia/
+.Julia/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build artifacts
+build/
+dist/
+lib/
+deps/
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -24,11 +33,10 @@ node_modules/
 
 # Coverage
 coverage/
-htmlcov/
-*.coverage
+*.cov
+.jl.cov
 
-# Build directories
-dist/
-build/
-target/
+# System
+.DS_Store
+Thumbs.db
 ```
