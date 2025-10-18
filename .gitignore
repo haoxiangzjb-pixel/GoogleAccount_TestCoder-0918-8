@@ -1,1 +1,31 @@
-(book_1245a6e8c2ebeaa7.json is a source/config file, not a build artifact or temp file, so it should not be ignored)
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# JSON files (if they are temporary/config files)
+*.json
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
+```
