@@ -2,7 +2,10 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.pkl
+
+# Dependencies
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -18,40 +21,7 @@ __pycache__/
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
+# Test files
+*.py~
+*~
 ```
