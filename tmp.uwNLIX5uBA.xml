@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <name>Иван Петров</name>
+    <id>12345</id>
+    <major>Информатика</major>
+    <year>3</year>
+    <email>ivan.petrov@example.com</email>
+</student>
