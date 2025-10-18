@@ -1,12 +1,23 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
-
 # Temporary files
 *.tmp
-*.temp
+*.ps1.tmp
 
 # Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
