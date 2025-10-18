@@ -1,14 +1,14 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
+*.class
+*.pyc
+__pycache__/
 
 # Dependencies
 node_modules/
@@ -22,7 +22,6 @@ venv/
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
@@ -44,6 +43,8 @@ target/
 .gradle/
 
 # Python specific
+*.pyc
+__pycache__/
 .mypy_cache/
 .pytest_cache/
 
