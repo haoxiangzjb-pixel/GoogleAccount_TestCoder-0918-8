@@ -1,12 +1,12 @@
 ```
-# Compiled and build artifacts
+# Compiled Python files
 *.pyc
 __pycache__/
 
 # Dependencies
 .venv/
 venv/
-node_modules/
+pip-wheel-metadata/
 
 # Logs and temp files
 *.log
@@ -22,25 +22,16 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage
-.coverage
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
 coverage/
 htmlcov/
+.coverage
 
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
-MANIFEST
-
-# Python
-*.py[cod]
-*$py.class
-*.so
-.Python
-*.pyc
-.pytest_cache/
+# Python cache
 .mypy_cache/
+.pytest_cache/
 ```
