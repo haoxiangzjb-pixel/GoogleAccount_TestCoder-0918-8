@@ -1,30 +1,7 @@
 ```
-# Puppet-related ignores
-*.pp.bak
-*.rb.bak
-.r10k*
+# Executable files
+swap_and_save
 
-# Dependencies
-modules/
-.r10k/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+# Output files
+*.txt
 ```
