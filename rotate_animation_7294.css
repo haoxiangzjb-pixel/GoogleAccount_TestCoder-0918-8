@@ -1,0 +1,36 @@
+/* 旋转动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate-element {
+  animation: rotate 2s linear infinite;
+  display: inline-block;
+}
+
+/* 示例：将旋转动画应用到一个正方形元素 */
+.rotate-box {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+/* 可选：添加更多变化的旋转效果 */
+.rotate-slow {
+  animation: rotate 4s linear infinite;
+}
+
+.rotate-fast {
+  animation: rotate 0.5s linear infinite;
+}
+
+.rotate-reverse {
+  animation: rotate 2s linear infinite reverse;
+}
