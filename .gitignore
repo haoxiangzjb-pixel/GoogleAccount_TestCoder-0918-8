@@ -1,55 +1,9 @@
 ```
-# Puppet files
-*.pp~
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Zig compiler and related artifacts
+zig/
+zig-*/
+**/zig/**
+**/zig-*/
 
 # Compressed files
 *.zip
@@ -74,4 +28,66 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts (from the large list of added files)
+**/build/**
+**/target/**
+**/dist/**
+**/lib/libc/**
+**/lib/compiler/**
+**/lib/compiler_rt/**
+**/lib/docs/**
+**/lib/include/**
+**/lib/fuzzer/**
+**/lib/init/**
+
+# Temporary files
+*.tmp
+*.temp
+
+# Cache directories
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+
+# Binary files
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.class
+*.pyc
+
+# Package managers
+node_modules/
+venv/
+.venv/
+
 ```
