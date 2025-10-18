@@ -1,57 +1,89 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.pkl
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
 # Distribution / packaging
-.Python
-build/
-develop-eggs/
 dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
+build/
+*.tar.gz
+*.whl
 *.egg
-MANIFEST
+*.egg-info/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Go specific
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+*.out
+*.test
+*.prof
+.coverprofile
+go.mod
+go.sum
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
