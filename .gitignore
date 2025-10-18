@@ -1,24 +1,27 @@
 ```
-# PowerShell script files (if generated/temporary)
-*.ps1
+# Compiled and build artifacts
+*.ex
+*.exs
 
-# Common temp files
-*.tmp
-*.temp
-*.log
+# Dependencies
+deps/
+_build/
+ebin/
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Temporary files
+*.tmp
 ```
