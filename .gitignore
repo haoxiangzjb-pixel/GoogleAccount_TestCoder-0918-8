@@ -1,5 +1,4 @@
-(circle_area.lua is a source code file, so no .gitignore rules needed)
-
-```lua
-
+```
+# GraphQL related
+*.graphql
 ```
