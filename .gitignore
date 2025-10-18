@@ -1,11 +1,12 @@
 ```
-# Compiled and build artifacts
+# Build artifacts
 *.o
 *.obj
+*.out
+*.exe
 *.dll
 *.so
-*.exe
-*.out
+*.a
 
 # Dependencies
 node_modules/
@@ -17,24 +18,24 @@ __pycache__/
 target/
 .gradle/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
+
+# System
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
