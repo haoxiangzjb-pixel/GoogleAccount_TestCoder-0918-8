@@ -1,9 +1,31 @@
 ```
-# R-specific ignores
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rds
-*.Rds
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.framework/
+*.a/
+*.dylib/
+*.so/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
 ```
