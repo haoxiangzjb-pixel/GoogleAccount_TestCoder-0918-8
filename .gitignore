@@ -1,4 +1,10 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Script backup files
+*.sh.bak
+*backup*.sh
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
 ```
