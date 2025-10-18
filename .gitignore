@@ -1,60 +1,35 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.perl
-*.thrift.cpp
-*.thrift.cc
-*.thrift.go
-*.thrift.swift
-*.thrift.csharp
-*.thrift.d
-*.thrift.js
-*.thrift.st
-*.thrift.erl
-*.thrift.rs
-*.thrift.ts
-*.thrift.dart
-*.thrift.lua
-*.thrift.ml
-*.thrift.x
-*.thrift.rb
-*.thrift.php
-*.thrift.perl
-*.thrift.go
-*.thrift.swift
-*.thrift.csharp
-*.thrift.d
-*.thrift.js
-*.thrift.st
-*.thrift.erl
-*.thrift.rs
-*.thrift.ts
-*.thrift.dart
-*.thrift.lua
-*.thrift.ml
-*.thrift.x
-*.thrift.rb
-*.thrift.php
-*.thrift.perl
-*.thrift.go
-*.thrift.swift
-*.thrift.csharp
-*.thrift.d
-*.thrift.js
-*.thrift.st
-*.thrift.erl
-*.thrift.rs
-*.thrift.ts
-*.thrift.dart
-*.thrift.lua
-*.thrift.ml
-*.thrift.x
+# Temporary files
+*.tmp
+tmp.*
+
+# Generated files
+*.proto
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
 ```
