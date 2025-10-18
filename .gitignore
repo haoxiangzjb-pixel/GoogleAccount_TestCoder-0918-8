@@ -1,3 +1,16 @@
 ```
-# SQL query files are source code - no need to ignore
+# Logs
+*.log
+
+# Perl-specific
+*.pl~
+
+# Temp files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
