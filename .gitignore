@@ -1,22 +1,37 @@
 ```
-# Puppet-related ignores
-*.pp.bak
-*.rb.bak
-.r10k*
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+target/
 
 # Dependencies
-modules/
-.r10k/
+.venv/
+venv/
+node_modules/
+.pip-cache/
+.tox/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
@@ -24,7 +39,26 @@ modules/
 *.swp
 *.swo
 
-# System
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.py[co]
+*$py.class
+
+# General
+*.tmp
+*~
 .DS_Store
 Thumbs.db
 ```
