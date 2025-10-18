@@ -1,23 +1,4 @@
 ```
-# Compiled and build artifacts
-*.class
-*.groovy.class
-
-# Dependencies
-.gradle/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+# API response files
+api_response_*.json
 ```
