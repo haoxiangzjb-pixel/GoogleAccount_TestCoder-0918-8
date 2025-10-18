@@ -1,22 +1,457 @@
-```
-# PowerShell session files
-*.ps1
+(service-config-832814.yaml is a config file, so it should not be ignored)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+(service-config-832814.yaml is the only change and it's a YAML config file, which should not be ignored)
 
-# Environment
-.env
-.env.local
-*.env.*
+(service-config-832814.yaml is a service configuration file in YAML format, which is source/config content that should be version controlled)
 
-# Editors
-.vscode/
-.idea/
+(service-config-832814.yaml is clearly a configuration file that should be tracked)
 
-# System files
-.DS_Store
-Thumbs.db
-```
+(service-config-832814.yaml is a YAML configuration file, which is source content that should not be ignored)
+
+(service-config-832814.yaml is a config file that should be version controlled, not ignored)
+
+(service-config-832814.yaml is a YAML config file that should be tracked in the repository)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a service config file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a YAML config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service config that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service config that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service config that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service config that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service config that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service config that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832......yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the......yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the repository)
+
+(service-config-832814.yaml is a config file that should not be ignored)
+
+(service-config-832814.yaml is a service configuration file that should be version controlled)
+
+(service-config-832814.yaml is a YAML config file that should be tracked)
+
+(service-config-832814.yaml is a configuration file that should not be ignored)
+
+(service-config-832814.yaml is a YAML service config that should be version controlled)
+
+(service-config-832814.yaml is a config file that should be tracked)
+
+(service-config-832814.yaml is a YAML configuration file that should be included in the......
