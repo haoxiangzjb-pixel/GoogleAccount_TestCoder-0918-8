@@ -1,55 +1,51 @@
 ```
-# GraphQL
-*.graphql
-*.gql
-
-# Dependencies
-node_modules/
-
-# Python
-__pycache__/
+# Compiled Python files
 *.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-env/
-ENV/
-.venv/
-.env
-.env.local
-.env.
-.envrc
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
+__pycache__/
 
-# Build artifacts
-dist/
-build/
-*.egg
-*.egg-info/
-.installed.cfg
-*.egg-info/
+# Virtual environments
+venv/
+.venv/
+env/
 
 # Logs
 *.log
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-Thumbs.db:encryptable
+# Temporary files
+*.tmp
+*.swp
 
-# Editor files
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pytest cache
+.pytest_cache/
+
+# MyPy cache
+.mypy_cache/
 ```

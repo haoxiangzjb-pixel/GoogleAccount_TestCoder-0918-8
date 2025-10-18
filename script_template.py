@@ -1,0 +1,36 @@
+import pandas as pd
+import random
+import string
+
+# Create a sample DataFrame
+data = {
+    'Name': ['Alice', 'Bob', 'Charlie', 'David', 'Eve', 'Frank'],
+    'Age': [25, 30, 35, 28, 22, 33],
+    'City': ['New York', 'London', 'Paris', 'Tokyo', 'Sydney', 'Berlin'],
+    'Salary': [50000, 60000, 70000, 55000, 45000, 65000]
+}
+
+df = pd.DataFrame(data)
+
+# Filter the DataFrame (e.g., people older than 25)
+filtered_df = df[df['Age'] > 25]
+
+print("Original DataFrame:")
+print(df)
+print("\nFiltered DataFrame (Age > 25):")
+print(filtered_df)
+
+# Generate a random filename
+random_filename = ''.join(random.choices(string.ascii_lowercase + string.digits, k=10)) + '.py'
+
+# Save the filtered DataFrame to the randomly named file
+with open(random_filename, 'w') as f:
+    f.write("# Filtered DataFrame saved to this file\n")
+    f.write("import pandas as pd\n\n")
+    # Convert DataFrame to a dictionary format that can be reconstructed
+    f.write("filtered_data_dict = ")
+    f.write(str(filtered_df.to_dict('records')))
+    f.write("\nfiltered_data = pd.DataFrame(filtered_data_dict)\n")
+    f.write("\nprint('Filtered data:')\nprint(filtered_data)\n")
+
+print(f"\nFiltered DataFrame saved to {random_filename}")
