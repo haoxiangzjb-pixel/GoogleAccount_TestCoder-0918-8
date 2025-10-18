@@ -1,70 +1,54 @@
 ```
-# XML files
-*.xml
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.egg-info/
-.eggs/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
+# Build directories
+dist/
+build/
 target/
 .gradle/
-build/
 
-# C/C++
-*.a
-*.lib
-*.so
-*.dylib
-*.dll
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -83,19 +67,8 @@ build/
 *.Z
 *.lz
 *.lzo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
-
-# Distribution
-dist/
-build/
-*.egg
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
