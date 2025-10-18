@@ -1,34 +1,4 @@
 ```
-# Julia specific
-*.ji
-*.jl.cov
-*.jl.mem
-.julia/
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependencies
-.julia/
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# API response files
+api_response*.json
 ```
