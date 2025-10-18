@@ -1,3 +1,7 @@
-(book.xml is a source/config file, so no ignores needed)
-
-(empty)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_program
+```
