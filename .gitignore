@@ -1,1 +1,19 @@
-Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Temporary files
+*.tmp
+tmp.*
+
+# MATLAB/Octave
+*.m~
+*.mat
+*.fig
+*.log
+
+# Editors
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
