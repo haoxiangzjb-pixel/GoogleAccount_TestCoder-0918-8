@@ -1,19 +1,30 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Dart/Flutter build artifacts
+.dart_tool/
+.packages
+build/
+*.g.dart
+*.freezed.dart
+*.g.part
 
-# Logs and temp files
+# Dependencies
+pubspec.lock
+
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
