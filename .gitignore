@@ -1,1 +1,23 @@
-(empty)
+```
+# Shell script artifacts
+*.sh.swp
+*.sh~
+
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
