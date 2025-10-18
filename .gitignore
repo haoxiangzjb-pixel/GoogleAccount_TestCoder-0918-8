@@ -1,40 +1,23 @@
 ```
-# Compiled files
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.o
-*.obj
-*.a
-*.lib
-*.dylib
-*.jar
+# PowerShell script files (if generated/temporary)
+*.ps1
 
-# Build directories
-nimcache/
-build/
-dist/
-target/
-
-# Dependencies
-.nimble/
-nimble-cache/
-
-# Logs and temp files
-*.log
+# Common temp files
 *.tmp
-*.swp
-*.swo
+*.temp
+*.log
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 *.env.*
