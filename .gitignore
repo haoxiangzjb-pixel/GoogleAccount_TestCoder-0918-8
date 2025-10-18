@@ -1,23 +1,32 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.log
+*.backup
+*.tmp
 
 # Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
