@@ -1,18 +1,32 @@
 ```
+# GraphQL files
+*.graphql
+
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.hi
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-dist/
-build/
-target/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -22,40 +36,10 @@ target/
 .DS_Store
 Thumbs.db
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Haskell specific
-*.hi
-*.o
-*.dyn_o
-*.dyn_hi
-*.prof
-*.v1hi
-*.v2hi
-*.v3hi
-*.v4hi
-*.v5hi
-*.v6hi
-*.v7hi
-*.v8hi
-*.v9hi
-*.v10hi
-*.dump-hi
-*.dump-boot
-*.stub.h
-*.stub.c
-*.hie
-*.ticks
-*.eventlog
-*.ghc.environment.*
 
 # Compressed files
 *.zip
