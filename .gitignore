@@ -1,4 +1,13 @@
 ```
-# Temporary shell scripts
-*.sh
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+test_add
+
+# Temp files
+*.asm
+*.tmp
 ```
