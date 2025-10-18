@@ -1,34 +1,21 @@
-```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-bin/
-obj/
-Debug/
-Release/
+```python
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-packages/
-node_modules/
+# Virtual environments
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-.Python/
-.pytest_cache/
-.mypy_cache/
+env/
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
-*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -36,16 +23,18 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-*.userprefs
-*.user
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-# Build outputs
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# Distribution artifacts
 dist/
 build/
-target/
-out/
+*.egg-info/
 ```
