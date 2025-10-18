@@ -1,19 +1,21 @@
 ```
-# Compiled and build artifacts
+# Compiled Python files
 *.pyc
 __pycache__/
 
-# Dependencies
-.venv/
+# Virtual environments
 venv/
-node_modules/
+.venv/
+env/
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -22,12 +24,17 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage
+# Coverage reports
 .coverage
 coverage/
 htmlcov/
 
 # Python cache
-.mypy_cache/
 .pytest_cache/
+.mypy_cache/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
