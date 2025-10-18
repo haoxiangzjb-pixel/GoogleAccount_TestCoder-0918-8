@@ -1,0 +1,32 @@
+```
+# Gradle
+.gradle/
+build/
+
+# Kotlin
+kotlinc/
+kotlin-compiler-*.zip
+
+# Dependencies
+lib/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
