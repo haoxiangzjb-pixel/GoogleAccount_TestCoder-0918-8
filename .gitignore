@@ -1,53 +1,43 @@
-```gitignore
-# Compiled Python files
-*.pyc
-__pycache__/
+```
+# Configuration files
+*.yaml
+*.yml
 
-# Models and pickled files (if they are large/generated)
-*.pkl
-*.pickle
-*.model
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Environment files
+# Environment and temporary files
 .env
 .env.local
-*.env.*
+.env.*
+*.tmp
+*.log
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# IDE files
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Python cache
-*.pyc
+# Dependencies and build artifacts
+node_modules/
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
-
-# Build artifacts
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 dist/
 build/
-*.egg-info/
+target/
+.venv/
+venv/
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
 ```
