@@ -1,4 +1,5 @@
-```
-# Compiled and build artifacts
-*.ex
+(database_config.ini is a config file, not a build artifact, dependency, or temp file - so no ignores needed)
+
+```text
+
 ```
