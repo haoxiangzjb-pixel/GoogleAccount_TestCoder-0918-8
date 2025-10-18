@@ -1,44 +1,4 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+(nodejs-deployment.yaml is a config file, not a build artifact, dependency, or temp file - so no ignores needed)
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-.Python
-*.so
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Testing
-.pytest_cache/
-.mypy_cache/
+```(empty)
 ```
