@@ -1,3 +1,41 @@
 ```
-# SQL query files are source code - no need to ignore
+# Compiled files
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dylib
+*.jar
+
+# Build directories
+nimcache/
+build/
+dist/
+target/
+
+# Dependencies
+.nimble/
+nimble-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
