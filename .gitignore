@@ -1,11 +1,25 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+lib/
+libs/
+jars/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
