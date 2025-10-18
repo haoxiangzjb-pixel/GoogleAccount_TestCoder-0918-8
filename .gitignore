@@ -1,51 +1,9 @@
 ```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-bin/
-obj/
-Debug/
-Release/
+# Zig compiler and related files
+zig-*/
+zig-checksum.sha256
 
-# Dependencies
-packages/
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python/
-.pytest_cache/
-.mypy_cache/
+# Compressed archives
+*.tar.xz
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.userprefs
-*.user
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build outputs
-dist/
-build/
-target/
-out/
 ```
