@@ -1,1 +1,42 @@
-(empty)
+```
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.bin
+*.out
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+*.lib
+*.so
+*.dylib
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Simulation and synthesis outputs
+sim/
+simv
+*.fst
+*.vpd
+*.fsdb
+DVEfiles/
+csrc/
+*.daidir/
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
