@@ -1,5 +1,32 @@
-(variable.hcl is a source/config file, so no ignores needed)
+```
+# Solidity compilation artifacts
+*.sol.js
+*.sol.map
+*.abi
+*.bin
+*.json
 
-```hcl
+# Build directories
+build/
+dist/
+out/
 
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
 ```
