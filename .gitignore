@@ -1,4 +1,4 @@
 ```
-# Temporary shell scripts
-*.sh
+# Configuration backup files
+config_*.toml
 ```
