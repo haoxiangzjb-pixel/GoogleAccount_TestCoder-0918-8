@@ -1,15 +1,62 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Vue.js/JavaScript project
+node_modules/
+dist/
+build/
+.nuxt/
+.vuepress/dist/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor and IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Dependencies cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
