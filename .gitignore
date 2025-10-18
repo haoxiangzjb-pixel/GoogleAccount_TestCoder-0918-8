@@ -1,13 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(binary_classifier_model.py and fv5t1iutxi.py are Python source files, which should not be ignored according to the rules)
 
-# Executables
-test_add
-
-# Temp files
-*.asm
-*.tmp
-```
+(empty - no build artifacts, dependencies, or temp files detected in the changes)
