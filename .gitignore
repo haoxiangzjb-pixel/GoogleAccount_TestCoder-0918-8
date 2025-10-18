@@ -1,10 +1,12 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Shell script artifacts
+*.sh.swp
+*.sh.swo
 
-# Configuration files that might contain sensitive data
-*config*.toml
-app_config_*.toml
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
