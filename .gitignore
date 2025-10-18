@@ -1,9 +1,28 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.rs.bk
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
-*.env.*
-
-# Configuration files that might contain sensitive data
-*.toml
+.env.*
 ```
