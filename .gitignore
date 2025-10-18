@@ -1,23 +1,44 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+*.jl.lib
+*.jl.a
+*.jl.obj
+*.jl.out
 
 # Dependencies
-vendor/
+julia-*/
+.julia/
+.JuliaProject
+.JuliaManifest
+
+# Build artifacts
+build/
+dist/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
