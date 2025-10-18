@@ -1,10 +1,16 @@
 ```
-# Environment and config files
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-# Logs and temporary files
+# Dependencies
+target/
+build/
+dist/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
@@ -13,7 +19,33 @@
 .vscode/
 .idea/
 
-# Database config files (if they contain sensitive info)
-*config*.json
-server-config*.json
+# Environment
+.env
+.env.local
+*.env.*
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.pyd
+
+# Java specific
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# IDE specific
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 ```
