@@ -1,15 +1,41 @@
-```
-# LaTeX build artifacts
-*.aux
+```matlab
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
+
+# Dependencies
+libs/
++packages/
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
