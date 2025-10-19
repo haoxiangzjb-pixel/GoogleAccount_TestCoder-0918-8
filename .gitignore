@@ -1,18 +1,9 @@
 ```
-# Compiled and build artifacts
-*.ex~
+# Executables
+ownership_advanced_demo_2
+ownership_demo_1
 
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+# Rust build artifacts
+target/
+Cargo.lock
 ```
