@@ -1,134 +1,53 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-target/
-Cargo.lock
+.venv/
+venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Python specific
-__pycache__/
+# Python cache
 *.pyc
+__pycache__/
 *.pyo
 *.pyd
+
+# Distribution / packaging
 .Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
-
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
+build/
+develop-eggs/
 dist/
-build/
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-
-# C/C++ specific
-*.a
-*.dylib
-*.so
-*.dll
-*.obj
-*.o
-*.out
-*.exe
-
-# Go specific
-*.o
-*.a
-*.so
-*.exe
-*.test
-*.prof
-bin/
-
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-.coverage
-.rspec
-test.rbx
-spec/reports/
-spec/examples.txt
-tmp/
-.rails
-vendor/bundle/
-.bundle/
-
-# Rust specific
-Cargo.lock
-target/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 ```
