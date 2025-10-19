@@ -1,4 +1,4 @@
 ```
-# Configuration files
-*.hcl
+# XML files
+*.xml
 ```
