@@ -1,21 +1,33 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Dependencies
-.julia/
-*.julia/
-deps/
-test/
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
-.julia_scratch/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
 ```
