@@ -52,4 +52,14 @@ if __name__ == "__main__":
     # Save the model weights
     torch.save(model.state_dict(), f"model_weights_{random_string}.pth")
     print(f"\nModel weights saved to 'model_weights_{random_string}.pth'")
-    print(f"Note: The model architecture is defined in this file: {__file__}")
+    
+    # Save this code to a randomly named .py file
+    import os
+    random_py_filename = f"/workspace/{random_string}_binary_classifier.py"
+    with open(__file__, 'r') as original_file:
+        code_content = original_file.read()
+    
+    with open(random_py_filename, 'w') as new_file:
+        new_file.write(code_content)
+    
+    print(f"Code saved to randomly named file: {random_py_filename}")
