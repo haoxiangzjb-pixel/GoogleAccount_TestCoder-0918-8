@@ -1,36 +1,27 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.fsxproj
-*.fsi
-*.fsx~
+```erlang
+# Compiled files
+*.beam
+*.app
+*.appup
+*.rel
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+deps/
+_build/
+ebin/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Output files
-*.txt
-!processed_numbers_*.txt
-
-# Build directories
-dist/
-build/
-target/
 ```
