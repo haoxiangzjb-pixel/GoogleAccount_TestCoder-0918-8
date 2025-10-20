@@ -1,29 +1,10 @@
-```gitignore
-# R build artifacts and temporary files
-.Rproj.user/
-.Rhistory
-.Rdata
-.Rds
-.rds
+```
+# R-specific build artifacts and temp files
+*.rds
 *.RData
-*.Rds
-
-# Plots and generated images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.svg
-
-# Temporary files
-*.tmp
-*~
-.swp
-.swo
-
-# System files
-.DS_Store
-Thumbs.db
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
 ```
