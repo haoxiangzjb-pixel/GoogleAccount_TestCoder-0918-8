@@ -1,1 +1,11 @@
-Nothing should be ignored since only a source code file (.java) was added.
+```
+# Executables
+numbers_loop
+
+# Fortran build artifacts
+*.o
+*.mod
+*.smod
+*.f90~
+*.for~
+```
