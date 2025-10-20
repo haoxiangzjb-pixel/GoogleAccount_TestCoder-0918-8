@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_1760949919.php` appears to be a PHP source file, which should not be ignored.
+```
+# Temporary files
+*.tmp
+*.temp
+tmp.*
+
+# TOML temporary files
+tmp.*.toml
+```
