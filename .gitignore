@@ -1,25 +1,24 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Kubernetes/YAML deployment files
+*.yaml
+*.yml
 
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# If this is a Node.js project (based on the deployment file name)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 .env
 .env.local
-.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
