@@ -1,13 +1,14 @@
 ```
 # Compiled and build artifacts
+*.beam
+*.app
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+ebin/
+deps/
+_build/
 
 # Logs and temp files
 *.log
@@ -18,8 +19,7 @@ vendor/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
