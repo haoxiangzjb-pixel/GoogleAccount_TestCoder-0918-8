@@ -2,6 +2,13 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -16,4 +23,56 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.so
+.Python
+*.pyc
+__pycache__/
+*$py.class
+*$py.o
+*$py.d
+*.egg-info/
+.egg-info/
+.installed.cfg
+*.egg
+dist/
+build/
+*.dist-info/
+*.dist-info
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+htmlcov/
+.cov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
 ```
+
+Wait, let me reconsider. The added files are just Python source files (`linear_regression_model.py`, `tf_model_9iy83nla.py`), which are regular source code files. There are no build artifacts, dependency directories, or temporary files in the change list that would warrant adding ignore rules.
+
+(empty)
