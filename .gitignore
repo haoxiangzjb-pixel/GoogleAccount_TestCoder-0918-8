@@ -1,1 +1,5 @@
-(book_1245a6e8c2ebeaa7.json is a source/config file, not a build artifact or temp file, so it should not be ignored)
+```
+# PowerShell script backup/swap files
+*.ps1~
+*~
+```
