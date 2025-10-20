@@ -1,1 +1,34 @@
-Nothing should be ignored since the added file 'hzhvkvakqs.kt' is a Kotlin source code file, which is a source file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rust-specific
+**/target/
+Cargo.lock
+```
