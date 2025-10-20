@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added files ('solve_linear_system.m', 'tfmhmx8q.m') are MATLAB source files which should be tracked in version control.
+```
+# Configuration and deployment files
+*.yaml
+*.yml
+
+# Kubernetes/Deployment artifacts
+*.yaml
+!*.yaml
+
+# The nginx-deployment.yaml should be tracked, so no specific ignores needed for this change
+```
+
+Wait, I need to reconsider. The only file added is `nginx-deployment.yaml` which is a source/config file, not a build artifact or temporary file. According to rule #6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+(empty — output nothing)
