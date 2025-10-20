@@ -1,20 +1,18 @@
 ```
-# Compiled and build artifacts
+# Zig build artifacts and dependencies
+zig-*/
+zig-cache/
+zig-out/
+
+# Compiled binaries
 *.o
 *.obj
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
 
 # Logs and temp files
 *.log
@@ -24,7 +22,7 @@ target/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
@@ -33,11 +31,6 @@ target/
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Compressed files
 *.zip
@@ -62,4 +55,5 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
 ```
