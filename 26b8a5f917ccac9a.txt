@@ -1,0 +1,8 @@
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.6   6016  3628 ?        Ss+  08:36   0:00 sudo python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root         2  0.0  0.0   6016   384 pts/0    Ss   08:36   0:00 sudo python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root         3 12.7 58.2 823536 318348 pts/0   Sl+  08:36   0:05 python openhands/action_execution_server.py --no-enable-browser --working-dir /workspace 35123
+root        28  0.1  0.7   6152  4312 ?        Ss   08:36   0:00 /usr/bin/tmux new-session -P -F#{session_id} -sopenhands-qwencoder-d7b9f820-3995-442d-807f-b993691a5d8e -d -c /workspace -x 1000 -y 1000
+root        37  0.0  0.6   4612  3780 pts/2    Ss   08:36   0:00 /bin/bash
+root       221  0.0  0.5   4348  3076 pts/2    S+   08:36   0:00 /bin/bash /workspace/get_processes.sh
+root       223  0.0  0.7   8532  4200 pts/2    R+   08:36   0:00 ps aux
