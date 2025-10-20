@@ -3,6 +3,14 @@
 *.pyc
 __pycache__/
 
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
 # Temporary files
 *.tmp
 *.swp
@@ -12,37 +20,21 @@ __pycache__/
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
 # Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Pytest cache
-.pytest_cache/
-
-# Mypy cache
+# Python cache
 .mypy_cache/
+.pytest_cache/
 
 # Distribution artifacts
 dist/
 build/
 *.egg-info/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
