@@ -1,7 +1,1 @@
-```
-# Swap result files
-swap_result_*.txt
-
-# Swap template directory
-swap_template/
-```
+Nothing should be ignored since only a TypeScript source file (.ts) was added.
