@@ -1,4 +1,31 @@
 ```
-# Compiled and build artifacts
-*.r
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Temporary filtered data files
+filtered_data_*.py
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
