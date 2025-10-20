@@ -1,25 +1,32 @@
 ```
-# Compiled and build artifacts
+# Ada build artifacts
 *.o
-*.obj
+*.ali
 *.out
+obj/
+lib/
 
 # Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+.gpr/
+build/
+dist/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# System files
+.DS_Store
+Thumbs.db
 ```
