@@ -1,10 +1,11 @@
 ```
-# Compiled and build artifacts
-*.rs.bk
-target/
+# Configuration files
+*.ini
 
-# Dependencies
-Cargo.lock
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -14,8 +15,7 @@ Cargo.lock
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
