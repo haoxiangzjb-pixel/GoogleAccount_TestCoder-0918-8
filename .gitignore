@@ -1,5 +1,3 @@
-```
-# Thrift generated files
-*.thrift.gen-*/
-gen-*/
-```
+(red_div_styles_12345.css, styles_a4b8c9.css are CSS source files, not build artifacts or temporary files, so they should not be added to .gitignore)
+
+(empty)
