@@ -1,12 +1,12 @@
 ```
-# Process output files
-*.txt
-
-# Python
-__pycache__/
+# Compiled Python files
 *.pyc
-*.pyo
-*.pyd
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
 
 # Logs
 *.log
@@ -14,18 +14,29 @@ __pycache__/
 # Temporary files
 *.tmp
 *.swp
-*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
