@@ -1,67 +1,28 @@
 ```
-# GraphQL files
-*.graphql
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
-dist/
-build/
-target/
+# Compiled files
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+*.hcr
 
 # Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
 
-# OS generated files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
