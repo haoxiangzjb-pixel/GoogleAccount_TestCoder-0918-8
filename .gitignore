@@ -1,73 +1,66 @@
-```
-# Database files
-*.db
-
-# Python
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
 # Dependencies
-.venv/
+node_modules/
 venv/
-env/
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Build directories
+.venv/
+__pycache__/
 dist/
 build/
-*.egg-info/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Temporary files
-*.tmp
-*~
-```
-
-Wait, let me reconsider this. The only added files are `sample_database.db` and `sqlite_table_creator_9823.py`. The database file might be intentional for the project, and the Python file is source code. Since there are no build artifacts, dependency directories, or other typical files to ignore, and the database file might be part of the intended project state:
-
-```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-.venv/
-venv/
-env/
-.env
-.env.local
-.env.*
-
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
+*.tmp
 
-# OS
+# Environment files
+.env
+.env.local
+.env.*
+
+# System files
 .DS_Store
 Thumbs.db
-```
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
