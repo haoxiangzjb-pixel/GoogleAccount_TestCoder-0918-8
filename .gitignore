@@ -38,10 +38,10 @@ venv/
 __pycache__/
 dist/
 build/
-.mypy_cache/
-.pytest_cache/
 target/
 .gradle/
+.mypy_cache/
+.pytest_cache/
 julia-*/
 zig*/
 
@@ -62,7 +62,7 @@ zig*/
 .DS_Store
 Thumbs.db
 
-# Coverage and test reports
+# Coverage and test output
 coverage/
 htmlcov/
 .coverage
