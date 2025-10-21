@@ -2,11 +2,11 @@
 *.pyc
 *.class
 *.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
 *.zip
 *.gz
@@ -30,11 +30,10 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 #Dependencies
-node_modules/
-venv/
 .venv/
+venv/
+node_modules/
 __pycache__/
 dist/
 build/
@@ -42,7 +41,8 @@ build/
 .pytest_cache/
 target/
 .gradle/
-
+julia-*/
+zig*/
 #Editors and IDEs
 .vscode/
 .idea/
@@ -50,14 +50,13 @@ target/
 *.swo
 *.log
 *.tmp
-
-#System and environment files
-.DS_Store
-Thumbs.db
+#Environment files
 .env
 .env.local
 .env.*
-
+#System files
+.DS_Store
+Thumbs.db
 #Coverage and test artifacts
 coverage/
 htmlcov/
