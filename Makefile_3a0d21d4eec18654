@@ -1,0 +1,11 @@
+# Makefile to compile a C program
+
+CC = gcc
+CFLAGS = -Wall -g
+
+3a0d21d4eec18654: hello.c
+	${CC} ${CFLAGS} -o $@ $<
+
+clean:
+	rm -f 3a0d21d4eec18654
+
