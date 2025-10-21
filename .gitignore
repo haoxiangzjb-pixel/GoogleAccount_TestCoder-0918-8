@@ -1,14 +1,19 @@
-```
-# Zig compiler and related artifacts
-zig/
-zig-*/
-**/zig/**
-**/zig-*/
-
-# Compressed files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.war
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
@@ -29,65 +34,35 @@ zig-*/
 *.tar.xz
 *.tar.zst
 
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
+venv/
+.venv/
+julia-*/
+zig*/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Logs
-*.log
-
-# Editor/IDE files
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
+*.tmp
 
 # Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage and testing
+# Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
 
-# Build artifacts (from the large list of added files)
-**/build/**
-**/target/**
-**/dist/**
-**/lib/libc/**
-**/lib/compiler/**
-**/lib/compiler_rt/**
-**/lib/docs/**
-**/lib/include/**
-**/lib/fuzzer/**
-**/lib/init/**
-
-# Temporary files
-*.tmp
-*.temp
-
-# Cache directories
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.cargo/
-
-# Binary files
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-*.class
-*.pyc
-
-# Package managers
-node_modules/
-venv/
-.venv/
-
-```
+# System files
+.DS_Store
+Thumbs.db
