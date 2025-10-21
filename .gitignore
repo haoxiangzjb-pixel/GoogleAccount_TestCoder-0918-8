@@ -1,42 +1,62 @@
-```
-# Compiled Python files
+#Compiled and build artifacts
 *.pyc
-__pycache__/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
-
-# Temporary files
 *.tmp
 *.swp
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Environment files
-.env
-.env.local
-*.env.*
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Editor/IDE files
+#Editors and IDEs
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage reports
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
-
-# Python cache
-.pytest_cache/
-.mypy_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
-```
