@@ -1,116 +1,13 @@
-```
-# Build artifacts and compiled files
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dylib
-*.dll
 *.exe
-*.out
-
-# Xcode/Swift build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
-build/
-DerivedData/
-
-# Dependencies
-Pods/
-Carthage/
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.nox/
-.pytest_cache/
-.mypy_cache/
-
-# Node.js (if applicable)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-coverage/
-.nyc_output
-coverage/
-.nyc_output/
-
-# Java (if applicable)
-*.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-bin/
-gen/
-
-# C/C++ (if applicable)
-*.o
-*.a
-*.so
 *.dll
-*.exe
+*.so
+*.a
 *.out
-obj/
-*.i
-*.ii
-*.s
-*.ii
-*.s
-*.mod
-*.smod
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.annot
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -134,4 +31,32 @@ obj/
 *.tar.xz
 *.tar.zst
 
-```
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
