@@ -44,30 +44,35 @@ target/
 .gradle/
 .julia/
 .julia/
-julia-*/
-zig*/
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.cache
-.coverage
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
-
-#Environment files
-.env
-.env.local
-.env.*
+.julia/
+.julia/
+.julia/
+.julia/
+.julia/
+.julia/
+.julia/
+.julia/
 
 #Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+#System files
 .DS_Store
 Thumbs.db
