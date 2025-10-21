@@ -1,24 +1,63 @@
-```
 # Compiled and build artifacts
-*.beam
 *.o
 *.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Dependencies
-ebin/
-deps/
+# Dependencies and package directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+zig-linux-x86_64-0.13.0/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editors and IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-# Environment
+# Environment and config files
 .env
 .env.local
-*.env.*
-```
+.env.*
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
