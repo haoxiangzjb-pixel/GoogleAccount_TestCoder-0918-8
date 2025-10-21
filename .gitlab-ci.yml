@@ -1,0 +1,23 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+# Job to run tests
+test_job:
+  stage: test
+  image: node:latest  # Using Node.js image as an example
+  before_script:
+    - npm install  # Install dependencies
+  script:
+    - npm test     # Run tests
+  artifacts:
+    when: always
+    paths:
+      - reports/   # Save test reports if generated
+    expire_in: 1 week
+  coverage: '/Coverage: \d+\.\d+%/'
+
+# You can customize the image based on your project's technology stack
+# For Python projects, use python:latest
+# For Java projects, use openjdk:latest
+# For other projects, choose the appropriate Docker image
