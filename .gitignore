@@ -1,7 +1,11 @@
-```
-# Executable files
-swap_and_save
+# HCL Terraform files
+*.hcl
 
-# Output files
-*.txt
-```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
