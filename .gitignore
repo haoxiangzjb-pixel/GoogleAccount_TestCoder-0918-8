@@ -1,18 +1,23 @@
 ```
-# Binary and compiled files
-*.f
-
-# Logs and temp files
+#Compiled and build artifacts
+*.cr
+*.o
+*.obj
+*.out
+#Dependencies
+node_modules/
+venv/
+.venv/
+target/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
+#Environment
 .env
 .env.local
-*.env.*
-
-# Editors
+.env.
+#Editors
 .vscode/
 .idea/
 ```
