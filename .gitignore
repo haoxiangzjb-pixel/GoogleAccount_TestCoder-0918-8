@@ -1,32 +1,84 @@
-# Fortran source files
-*.f90
-*.f
-*.F90
-*.F
-
-# Compiled and build artifacts
-*.o
-*.mod
-*.exe
+# LaTeX temporary files
+*.aux
+*.log
+*.toc
 *.out
-build/
-dist/
-#Dependencies
-venv/
-.env
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.lof
+*.lot
+*.idx
+*.ind
+*.ilg
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glg
+*.ist
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+*.dvi
+*.ps
+*.eps
+*.bbl
+*.blg
+*.lof
+*.lot
+*.idx
+*.ind
+*.ilg
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glg
+*.ist
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.synctex(busy)
+*.auxlock
+*.backup
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+*.env
 .env.local
-*.env.*
-#Logs and temp files
+.env.*
+# Editors
+.vscode/
+.idea/
+# Logs
 *.log
 *.tmp
 *.swp
-#Editors
-.vscode/
-.idea/
-#System files
-.DS_Store
-Thumbs.db
-#Compressed files
+*.swo
+# Build artifacts
+dist/
+build/
+target/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.julia/
+.zig/
+# Compressed files
 *.zip
 *.gz
 *.tar
