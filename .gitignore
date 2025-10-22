@@ -1,20 +1,2 @@
 ```
-#Temp files
-*.tmp
-*.swp
-*.swo
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Logs
-*.log
-
-#Editor/IDE
-.vscode/
-.idea/
-
-#Temp markdown files
-tmp.*.md
 ```
