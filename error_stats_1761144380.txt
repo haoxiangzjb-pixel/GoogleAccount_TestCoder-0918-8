@@ -1,0 +1,12 @@
+日志文件: /workspace/sample.log
+分析时间: Wed Oct 22 14:46:20 2025
+
+错误统计:
+==============================
+CRITICAL    : 1
+ERROR       : 4
+EXCEPTION   : 1
+FATAL       : 1
+WARNING     : 2
+
+总计      : 9
