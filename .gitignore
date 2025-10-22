@@ -1,16 +1,51 @@
-```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+# Fortran source files
+*.f90
+*.f
+*.F90
+*.F
 
-# Logs and temp files
+# Compiled and build artifacts
+*.o
+*.mod
+*.exe
+*.out
+build/
+dist/
+#Dependencies
+venv/
+.env
+.env.local
+*.env.*
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
+#Editors
 .vscode/
 .idea/
-```
+#System files
+.DS_Store
+Thumbs.db
+#Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
