@@ -1,13 +1,39 @@
-#Compiled and build artifacts
+# Python
+__pycache__/
 *.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+.coverage.*
+coverage/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Dependencies
+venv/
+.env
+.env.local
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
 *.zip
 *.gz
 *.tar
@@ -30,24 +56,3 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-dist/
-build/
-target/
-*.log
-*.tmp
-*.swp
-*.swo
-*.log
-*.env.*
-.env
-.env.local
-*.env
-.vscode/
-.idea/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.cov
-.coverage
