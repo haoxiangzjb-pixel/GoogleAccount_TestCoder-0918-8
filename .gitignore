@@ -1,26 +1,2 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.so
-*.dll
-*.exe
-
-# Dependencies
-lib/
-obj/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
