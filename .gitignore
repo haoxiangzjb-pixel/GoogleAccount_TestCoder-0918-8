@@ -1,20 +1,8 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Generated files
+UYpGYVCyhy.txt
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+# F# script files
+*.fsx
 
 # Logs and temp files
 *.log
@@ -24,8 +12,3 @@ target/
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
