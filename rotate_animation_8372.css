@@ -1,0 +1,24 @@
+/* 旋转动画CSS */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素类 */
+.rotating-element {
+  animation: rotate 2s linear infinite;
+  display: inline-block;
+}
+
+/* 示例：一个旋转的正方形 */
+.rotating-box {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
