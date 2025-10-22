@@ -1,38 +1,36 @@
-```
-# Compiled files
-*.plc
-*.plx
-
-# Dependencies
-lib/
-local/
-
-# Logs and temp files
+```gitignore
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.a
+*.out
+#Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
+*.swo
+#Environment
 .env
 .env.local
-*.env.*
-
-# Editors
+.env.
+#Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
+#System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+#Compressed files
 *.zip
 *.gz
 *.tar
