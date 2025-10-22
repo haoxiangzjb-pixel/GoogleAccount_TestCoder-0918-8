@@ -1,5 +1,15 @@
-```
-# PowerShell script backup/swap files
-*.ps1~
-*~
-```
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.out
+# Go dependencies
+vendor/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
