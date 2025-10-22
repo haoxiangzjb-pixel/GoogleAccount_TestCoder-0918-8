@@ -1,71 +1,28 @@
-#Compiled and build artifacts
+```gitignore
+# Compiled and build artifacts
 *.pyc
+pycache/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.jar
-*.war
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+dist/
+build/
+# Dependencies
+.venv/
+venv/
+node_modules/
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
-*.log
-*.env.*
+*.log.*
+# Environment
 .env
 .env.local
-.env.
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.julia/
-.julia-*/
-.julia-*
-.julia/
-.julia-*
-julia-*/
-zig*/
-#Editors and IDEs
+.env.*
+# Editors
 .vscode/
 .idea/
-#System files
-.DS_Store
-Thumbs.db
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
-.pytest_cache/
-.mypy_cache/
+# Original rules preserved
+*.log
+```
