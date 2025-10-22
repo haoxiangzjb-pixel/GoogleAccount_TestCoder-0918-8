@@ -1,37 +1,62 @@
-```
-# Python
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Generated files
-dist/
-build/
-*.egg-info/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.cr
 *.log
-
-# Editor
-.vscode/
-.idea/
+*.tmp
 *.swp
 *.swo
-*.tmp
-
-# OS
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.env
+*.env.*
+.env.local
+.coverage
+coverage/
+htmlcov/
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia-*/
+.julia-*
+.zig/
+.zig-*/
+.zig-*
+#Editors and IDEs
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
-```
