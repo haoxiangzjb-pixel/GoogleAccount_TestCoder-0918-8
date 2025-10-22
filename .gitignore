@@ -1,2 +1,45 @@
-```
-```
+# Xcode
+*.xcodeproj
+*.xcworkspace
+.DS_Store
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Build artifacts
+build/
+DerivedData/
+
+# Swift Package Manager
+.swiftpm/
+.swiftdoc/
+Package.resolved
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+.icon
+Icon
+Icon\r
+Icon?
+Icon^M
+Icon~
