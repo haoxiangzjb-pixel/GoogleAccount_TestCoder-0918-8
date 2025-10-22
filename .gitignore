@@ -1,23 +1,14 @@
-```
-# Compiled and build artifacts
-*.solc
-*.abi
-*.bin
-*.json
+# Visual Basic files
+*.vba
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary and backup files
 *.tmp
+*.swp
+*.swo
 
-# Editors
+# Logs
+*.log
+
+# IDE specific
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
