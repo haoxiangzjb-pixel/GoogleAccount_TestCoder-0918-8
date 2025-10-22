@@ -1,48 +1,24 @@
 ```
-# Compiled and build artifacts
-*.class
+#Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-
-# Dependencies
-venv/
+dist/
+build/
+#Dependencies
 .venv/
-target/
-.gradle/
-
-# Logs and temp files
+venv/
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
+#Environment
 .env
 .env.local
-*.env.*
-
-# Editors
+.env.
+#Editors
 .vscode/
 .idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Scala specific
-*.class
-*.jar
-*.war
-*.ear
-.DS_Store
 ```
