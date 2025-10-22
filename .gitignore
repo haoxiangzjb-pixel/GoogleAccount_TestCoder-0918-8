@@ -1,1 +1,10 @@
-(book_1245a6e8c2ebeaa7.json is a source/config file, not a build artifact or temp file, so it should not be ignored)
+# Zig binary and build artifacts
+hello_zig_12345
+hello_zig_12345.o
+
+# Zig toolchain and build files
+zig-linux-x86_64-0.13.0/
+
+# Generated Zig program
+zig_program_abcd1234.zig
+zig-linux-x86_64-0.13.0.tar
