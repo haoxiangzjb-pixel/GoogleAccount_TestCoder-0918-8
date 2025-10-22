@@ -1,29 +1,2 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-lib/
-libs/
-jars/
-
-# IDE
-.settings/
-.project
-.classpath
-
-# System
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*~
 ```
-
-Wait, looking at the added files again: `Calculator.java`, `CalculatorAddTest.java`, `wbrcmahoou.java` - these are all source code files (.java), not build artifacts or dependencies. No compiled files, no dependency directories, no temp files in the changes.
-
-(empty)
