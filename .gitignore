@@ -1,1 +1,19 @@
-Nothing should be ignored since only a TypeScript source file (.ts) was added.
+# Visual Basic files
+*.bas
+
+# Temporary and swap files
+*.tmp
+*.swp
+*.swo
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
