@@ -1,35 +1,13 @@
-# Compiled and build artifacts
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.out
-*.a
-*.so
-*.dll
 *.exe
-
-# Dependencies and toolchains
-zig-linux-x86_64-0.13.0/
-julia-*/
-zig*/
-target/
-.gradle/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-
-# System/Environment files
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
-
-# Common compressed files
+*.dll
+*.so
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -52,3 +30,37 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+*.env
+*.env.local
+*.env.
+.DS_Store
+Thumbs.db
+coverage/
+htmlcov/
+.cov
+.coverage
+#Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.julia/
+.julia-*/
+.julia-*
+.julia-*/.*
+julia-*/
+zig*/
+#Editors and IDEs
+.vscode/
+.idea/
+#Build directories
+dist/
+build/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
