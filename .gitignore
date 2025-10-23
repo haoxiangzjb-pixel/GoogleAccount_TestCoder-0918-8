@@ -1,22 +1,13 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.zip
 *.gz
 *.tar
@@ -40,7 +31,36 @@ Thumbs.db
 *.tar.xz
 *.tar.zst
 
-# Shell script backup/temp files
-*.sh~
-*~
-```
+#Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+julia-*/
+zig*/
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Coverage and test output
+coverage/
+htmlcov/
+.coverage
