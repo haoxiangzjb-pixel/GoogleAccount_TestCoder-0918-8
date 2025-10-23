@@ -1,11 +1,17 @@
-# Compiled and build artifacts
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
+*.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -29,7 +35,7 @@
 *.tar.xz
 *.tar.zst
 
-# Dependencies and package directories
+#Dependencies
 node_modules/
 venv/
 .venv/
@@ -38,26 +44,21 @@ dist/
 build/
 target/
 .gradle/
-zig-linux-x86_64-0.13.0/
+.mypy_cache/
+.pytest_cache/
 
-# Editors and IDE files
+#Editors and IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 *.log
 *.tmp
 
-# Environment and config files
+#Environment files
 .env
 .env.local
 .env.*
 
-# Coverage and test artifacts
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
-
-# System files
-.DS_Store
-Thumbs.db
