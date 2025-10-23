@@ -1,47 +1,12 @@
-```
-# Compiled and build artifacts
-*.v~
-
-# Dependencies
-# (no dependency directories detected in changes)
-
-# Logs and temp files
-*.log
+# Temporary and build artifacts
+tmp.DcrPhWQn7Q.sh
 *.tmp
+*.log
 *.swp
-
-# Environment
-.env
+*.swo
+*.env
+*.env.*
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Build directories
-dist/
-build/
-*.egg-info/
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -64,4 +29,21 @@ build/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia-*/
+.zig/
+# IDE and editor files
+.vscode/
+.idea/
+# System files
+.DS_Store
+Thumbs.db
