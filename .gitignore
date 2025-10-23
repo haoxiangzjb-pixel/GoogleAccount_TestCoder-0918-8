@@ -1,32 +1,6 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-
-# Build artifacts
-dist/
-build/
-target/
+# Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
 *.exe
@@ -34,18 +8,70 @@ target/
 *.so
 *.a
 *.out
+*.class
+*.jar
+*.war
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# System files
-.DS_Store
+# Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.julia/
+julia-*/
+zig*/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.backup
+*.bak
 Thumbs.db
+.DS_Store
 
-# Coverage
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+
+# Coverage and test artifacts
 coverage/
 htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
 .pytest_cache/
-.gradle/
-```
+.mypy_cache/
+.coverage
+.coverage.*
+.coverage*
+.coverage.data
