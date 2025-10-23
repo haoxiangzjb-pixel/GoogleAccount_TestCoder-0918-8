@@ -34,7 +34,14 @@
 *.tmp
 *.swp
 *.swo
-*.log
+*.env
+*.env.*
+.env.local
+.DS_Store
+Thumbs.db
+coverage/
+htmlcov/
+.coverage
 
 #Dependencies
 node_modules/
@@ -48,20 +55,6 @@ target/
 .mypy_cache/
 .pytest_cache/
 
-#Editors and IDEs
+#Editors
 .vscode/
 .idea/
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
