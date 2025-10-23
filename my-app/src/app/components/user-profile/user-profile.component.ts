@@ -5,6 +5,8 @@ export interface User {
   name: string;
   email: string;
   avatar?: string; // Optional property
+  createdAt?: Date;
+  lastLogin?: Date;
 }
 
 @Component({
@@ -17,6 +19,8 @@ export interface User {
         <h3>{{ user.name }}</h3>
         <p>Email: {{ user.email }}</p>
         <p>ID: {{ user.id }}</p>
+        <p *ngIf="user.createdAt">Created: {{ user.createdAt | dateFormat }}</p>
+        <p *ngIf="user.lastLogin">Last Login: {{ user.lastLogin | dateFormat:'dd/MM/yyyy HH:mm' }}</p>
       </div>
       <ng-template #noUser>
         <p>No user data available.</p>
@@ -48,6 +52,8 @@ export class UserProfileComponent {
     id: 1,
     name: 'John Doe',
     email: 'john.doe@example.com',
-    avatar: 'https://via.placeholder.com/100' // Placeholder image
+    avatar: 'https://via.placeholder.com/100', // Placeholder image
+    createdAt: new Date('2023-01-15'),
+    lastLogin: new Date('2023-10-20T14:30:00')
   };
 }
