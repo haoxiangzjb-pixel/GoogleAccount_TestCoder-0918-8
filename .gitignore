@@ -50,8 +50,6 @@ target/
 #Editors and IDEs
 .vscode/
 .idea/
-*.log
-*.tmp
 
 #Environment files
 .env
@@ -62,7 +60,7 @@ target/
 .DS_Store
 Thumbs.db
 
-#Coverage and test artifacts
+#Coverage and test reports
 coverage/
 htmlcov/
 .coverage
