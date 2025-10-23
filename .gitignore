@@ -56,7 +56,11 @@ target/
 .env.local
 .env.*
 
-#Coverage and test reports
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
