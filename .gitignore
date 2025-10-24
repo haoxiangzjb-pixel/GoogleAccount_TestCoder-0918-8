@@ -1,3 +1,1 @@
-(join_query.sql is a source file, no build artifacts, dependencies, or temp files detected)
-
-(empty — output nothing)
+Nothing should be ignored based on the provided file changes. The added file 'queue_manager.cr' is a source code file (Crystal language) and no build artifacts, dependencies, or temporary files are present in the changes.
