@@ -1,27 +1,61 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+```yaml
+# Configuration files
+*.yml
+*.yaml
 
-# Dependencies
-vendor/
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment and local config
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Archives
+# Dependencies and build artifacts
+node_modules/
+dist/
+build/
+target/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Compressed files
 *.zip
 *.gz
 *.tar
