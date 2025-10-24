@@ -1,68 +1,65 @@
-#Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-#Editors and IDEs
+# Editors
 .vscode/
 .idea/
-*.log
-*.tmp
 
-#Environment files
-.env
-.env.local
-.env.*
-
-#System files
+# System files
 .DS_Store
 Thumbs.db
 
-#Coverage and test artifacts
-coverage/
-htmlcov/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+*.sconsign.dblite
+.sconsign.dblite
+*.mono
+*.log
+.Python
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# PowerShell
+*.tmp
+*~
+```
+
+Wait, let me reconsider this. The added files are shell scripts and PowerShell scripts (.sh, .ps1) which are source files, not build artifacts or temporary files. Looking at the list again:
+
+- `get-user-info-simulation.sh` - shell script (source code)
+- `get-user-info.ps1` - PowerShell script (source code) 
+- `user_info_1545.ps1` - PowerShell script (source code)
+- `user_info_1745.ps1` - PowerShell script (source code)
+
+These are all source code files, not build artifacts, dependencies, or temporary files. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
+
+```
+
+```
