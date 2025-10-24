@@ -1,1 +1,20 @@
-disk_check_6f278f1dc65d1208.sh
+```
+# Compiled and build artifacts
+*.css.map
+*.css.gz
+*.css.br
+
+# Cache directories
+.cache/
+.node_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+.env.*
+```
