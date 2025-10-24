@@ -1,2 +1,4 @@
 ```
+# Thrift generated files
+*.thrift
 ```
