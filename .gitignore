@@ -1,34 +1,13 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.d.ts
+# VBA specific ignores
+*.vba~
 
-# Dependencies
-node_modules/
+# Backup files
+*~
+*.bak
+*.backup
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Build directories
-dist/
-build/
-target/
+*.temp
 ```
