@@ -1,35 +1,51 @@
 ```
-# VBA and Excel related
-*.vba
-*.bas
-*.frm
-*.cls
-*.vbs
+# Julia installation
+julia-*/
+!julia-*/share/julia/stdlib/v1.9/**/
+!julia-*/share/julia/base/**
 
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Julia build artifacts and compiled files
+*.ji
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.obj
+*.o
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Compressed files
+*.tar.gz
+*.tar
+*.gz
+*.zip
+*.rar
+*.7z
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 
-# Environment
-.env
-.env.local
-*.env.*
+# Julia-specific compiled/cache files
+julia-*/share/julia/compiled/
+julia-*/share/julia/base.cache
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Julia test packages and artifacts
+julia-*/share/julia/stdlib/v1.9/Pkg/test/test_packages/
+julia-*/share/julia/test/depot/
 
-# OS generated files
+# Julia specific temp files
+*.jl~
+
+# System files
 .DS_Store
 Thumbs.db
 ```
