@@ -1,0 +1,22 @@
+# Конфигурация приложения
+[application]
+name = "MyApp"
+version = "1.0.0"
+debug = true
+
+[server]
+host = "localhost"
+port = 8080
+timeout = 30
+
+[database]
+url = "postgresql://user:password@localhost/myapp"
+pool_size = 10
+
+[logging]
+level = "info"
+file = "app.log"
+
+[features]
+enable_cache = true
+max_connections = 100
