@@ -1,31 +1,4 @@
-```
-# Compiled and build artifacts
-*.js.map
-*.js.flow
-*.min.js
-*.bundle.js
-
-# Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and test reports
-coverage/
-htmlcov/
-*.coverage
-.nyc_output/
+```toml
+# Configuration backup files
+config_*.toml
 ```
