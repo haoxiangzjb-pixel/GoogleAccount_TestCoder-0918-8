@@ -1,9 +1,1 @@
-```
-# Zig compiler and related files
-zig-*/
-zig-checksum.sha256
-
-# Compressed archives
-*.tar.xz
-
-```
+Nothing should be ignored based on the provided file changes. The added file '4bsltshbtg.py' is a source code file that should be tracked in version control.
