@@ -1,10 +1,1 @@
-```
-# Script backup files
-*.sh.bak
-*backup*.sh
-
-# Temporary and backup files
-*.tmp
-*.bak
-*.backup
-```
+Nothing should be ignored based on the provided file changes. The added file 'rb3d0etjvn.py' is a source code file and should not be added to .gitignore.
