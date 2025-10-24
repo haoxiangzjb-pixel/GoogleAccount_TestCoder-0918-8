@@ -1,51 +1,74 @@
-```
-# Compiled Python files
+```fsharp
+# Compiled and build artifacts
+*.fsx~
+*.fsi~
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
 *.pyc
-__pycache__/
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 
-# Virtual environments
+# Dependencies
+node_modules/
 venv/
 .venv/
-env/
+__pycache__/
+.pipenv/
+poetry.lock
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+Cargo.lock
+.packages
+.project
+.c9/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
+*.swo
+*.bak
+*.~
+*~
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+.envrc
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
 
-# Coverage reports
-.coverage
+# Coverage
 coverage/
 htmlcov/
+.coverage
+*.gcov
+*.profdata
 
-# Python cache
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Pytest cache
-.pytest_cache/
-
-# MyPy cache
-.mypy_cache/
+# OS generated
+.DS_Store
+ehthumbs.db
+Icon?
+Thumbs.db
+*:*
 ```
