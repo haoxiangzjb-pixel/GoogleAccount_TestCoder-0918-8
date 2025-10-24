@@ -1,10 +1,32 @@
-```
-# Environment and config files
-*.env
-*.env.local
-*.env.*
+```gitignore
+# XML files
+*.xml
 
-# Database config files
-database_config_*.ini
-db_config_*.ini
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
 ```
