@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'user-profile-babed5fd.component.ts' is a source code file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
