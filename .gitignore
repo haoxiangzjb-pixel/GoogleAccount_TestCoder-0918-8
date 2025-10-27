@@ -1,18 +1,5 @@
-```
-# Compiled and build artifacts
-*.ex~
+(server.go is a source file, so no ignores needed)
 
-# Editors
-.vscode/
-.idea/
+```go
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
