@@ -1,14 +1,15 @@
 ```
 # Compiled and build artifacts
-*.js
-
-# Dependencies
-node_modules/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
