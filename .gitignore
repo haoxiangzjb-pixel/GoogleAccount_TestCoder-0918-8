@@ -1,25 +1,10 @@
 ```
-# Docker-related
-Dockerfile*
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Compiled files
+*.class
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
 
 # Environment
 .env
@@ -29,10 +14,18 @@ target/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# System files
 .DS_Store
 Thumbs.db
 
