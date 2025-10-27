@@ -1,12 +1,8 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
-*.zip
+```bash
+# Temp files and test artifacts
+*_test_file.txt_*
+*.tmp
+
+# Backup files
+*backup_*
 ```
