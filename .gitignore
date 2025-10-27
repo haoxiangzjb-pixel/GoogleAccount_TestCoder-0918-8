@@ -1,1 +1,37 @@
-Nothing to output - the added file 'useCounter.jsx' is a source code file and should not be ignored.
+```
+# TypeScript/JavaScript build artifacts
+*.tsbuildinfo
+*.js.map
+*.ts.map
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+.nyc_output/
+
+# Dependency directories
+node_modules/
+dist/
+build/
+.npm/
+.yarn/
+
+# System files
+.DS_Store
+Thumbs.db
+```
