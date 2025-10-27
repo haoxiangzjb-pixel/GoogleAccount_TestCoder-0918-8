@@ -1,54 +1,64 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
+# Compiled files
+*.csproj.user
+*.suo
+*.userosscache
+*.userprefs
+[Thumbs.db]
+ehthumbs.db
+*.ilk
+*.meta
+*.pidb
+*.pdb
+*.iobj
+*.ipdb
 *.exe
 *.dll
 *.so
-*.a
+*.dylib
+*.class
+*.o
+*.obj
 *.out
-
-# Dependencies
+*.a
+*.lib
+*.swp
+*.swo
+*.tmp
+*.log
+*.cache
+*.cached
+*.coverage
+coverage/
+htmlcov/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv
+.ENV
+env.bak
+venv.bak
+*.egg-info/
 dist/
 build/
+*.egg
 target/
 .gradle/
-
-# Python specific
 .mypy_cache/
 .pytest_cache/
-
-# Compressed files
+.julia/
+julia-*/
+zig*/
 *.zip
 *.gz
 *.tar
