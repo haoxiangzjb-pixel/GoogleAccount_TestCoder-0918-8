@@ -1,5 +1,7 @@
-(database_config.ini, generate_random_ini.py, vwqwzj5nt0.ini are all .ini files which are config/source files, so no ignores needed)
-
-```text
-
+```
+# Generated from file changes
+# Thrift generated files
+*.thrift.g.py
+*.thrift.py
+gen-*/
 ```
