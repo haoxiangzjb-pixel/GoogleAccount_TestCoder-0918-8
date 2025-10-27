@@ -1,53 +1,62 @@
-```gitignore
-# Compiled Python files
-*.pyc
-__pycache__/
+```fsharp
+# Compiled and build artifacts
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.tlb
+*.tlh
+*.tmp
 
-# Models and pickled files (if they are large/generated)
-*.pkl
-*.pickle
-*.model
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+out/
 
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Python cache
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Build artifacts
+# Build output
+Debug/
+Release/
+bin/
+obj/
+out/
 dist/
 build/
-*.egg-info/
+target/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
 ```
