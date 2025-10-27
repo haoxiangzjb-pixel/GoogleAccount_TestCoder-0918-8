@@ -1,7 +1,1 @@
-```
-# JSON data files (likely generated/output files)
-*.json
-
-# If these are book data files that are generated, ignore them
-book_*.json
-```
+Nothing to ignore - the added file 'ancestor_relations.pl' is a source code file (Prolog file) and no build artifacts, dependencies, or temporary files are present in the changes.
