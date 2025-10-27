@@ -1,68 +1,24 @@
-#Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-#Dependencies
-.venv/
-venv/
-node_modules/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-julia-*/
-zig*/
-
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
+```
+# Temp files
 *.tmp
+*.temp
 
-#Environment files
-.env
-.env.local
-.env.*
+# Log files
+*.log
 
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
+# Backup files
+*~
+*.bak
+*.backup
 
-#System files
+# System files
 .DS_Store
 Thumbs.db
+
+# Temporary files from text editors
+*.swp
+*.swo
+
+# Local config files
+*.local
+```
