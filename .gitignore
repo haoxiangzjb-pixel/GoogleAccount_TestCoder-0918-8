@@ -1,12 +1,13 @@
 ```
 # Compiled and build artifacts
-*.beam
+*.class
 *.o
 *.obj
+*.out
 
 # Dependencies
-ebin/
-deps/
+target/
+.libs/
 
 # Logs and temp files
 *.log
@@ -21,4 +22,33 @@ deps/
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
