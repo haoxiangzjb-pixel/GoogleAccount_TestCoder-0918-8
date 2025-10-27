@@ -1,11 +1,1 @@
-# XML Configuration Files
-*.xml
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+Nothing to ignore - the added file is a source code file (.go) which should be tracked in version control.
