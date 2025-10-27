@@ -1,0 +1,46 @@
+/* Rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply the rotation animation to an element */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Alternative rotating element with different style */
+.rotating-box {
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+  border-radius: 10px;
+  margin: 50px auto;
+  animation: rotate 4s linear infinite;
+}
+
+/* Rotating circle */
+.rotating-circle {
+  width: 120px;
+  height: 120px;
+  background-color: #e74c3c;
+  border-radius: 50%;
+  margin: 50px auto;
+  animation: rotate 3s ease-in-out infinite;
+}
+
+/* Faster rotation */
+.fast-rotate {
+  animation: rotate 1s linear infinite;
+}
