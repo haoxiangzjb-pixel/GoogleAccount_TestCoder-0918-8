@@ -1,3 +1,25 @@
-(binary_classifier_model.py and binary_classifier_pezthwrxwm.py are Python source files, which should not be ignored according to the rules)
-
-(empty - no build artifacts, dependencies, or temp files detected)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.beam
+*.ez
+*.plt
+*.dump
+*.eunit
+# Dependencies
+.deps/
+_build/
+deps/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+```
