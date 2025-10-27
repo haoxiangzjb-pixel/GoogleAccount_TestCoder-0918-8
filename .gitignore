@@ -1,8 +1,4 @@
 ```
-# Configuration and deployment files
-*.yaml
-*.yml
-
-# Kubernetes/Deployment artifacts
-*.yaml
+# Logs and temp files
+*.log
 ```
