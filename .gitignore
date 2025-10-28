@@ -1,22 +1,11 @@
 ```
 # Compiled and build artifacts
-*.rs.bk
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-.cargo/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
+*.log
 
 # Environment
 .env
@@ -26,22 +15,16 @@ target/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific (if mixed project)
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-.Python
-*.pyd
-
-# System files
-.DS_Store
-Thumbs.db
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
