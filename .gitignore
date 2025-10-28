@@ -1,45 +1,37 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-*.class
+# Dependencies
+go.sum
+vendor/
+
+# Compiled binaries
 *.exe
 *.dll
 *.so
 *.a
+*.o
+*.obj
 *.out
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Build artifacts
+bin/
+build/
+dist/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-.julia/
-zig*/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
 # System files
 .DS_Store
@@ -49,6 +41,32 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage*
+nosetests.xml
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+.installed.cfg
+*.egg
 
 # Compressed files
 *.zip
