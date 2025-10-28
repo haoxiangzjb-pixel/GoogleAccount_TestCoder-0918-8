@@ -1,37 +1,42 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
-
-# Compiled and build artifacts
-*.o
-*.so
-*.dll
-*.dylib
-*.a
-*.obj
-*.out
-
-# Dependencies
-library/
-lib/
-.libs/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+tmp.*
+
+# XML backup/config files
+*.xml~
 
 # Environment
-.Renviron
-.Rprofile
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
+.coverage
+coverage/
+htmlcov/
 
 # Editors
-.Rhistory
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
 .DS_Store
 Thumbs.db
 ```
