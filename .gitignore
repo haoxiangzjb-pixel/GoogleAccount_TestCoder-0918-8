@@ -1,71 +1,26 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
 # Compiled files
-*.pyc
-*.class
+*.mex*
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
-*.out
+*.a
+*.so
+*.dll
+*.exe
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+*~
+```
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+Wait, I need to reconsider this. The added files are `.m` files which are MATLAB source files, not build artifacts. MATLAB source files should not be ignored. Let me check again:
+
+The files added are `dzlxfif7ybcu.m` and `sine_wave_plot.m` - these are MATLAB source code files, which should be tracked in git, not ignored.
+
+Since only source files (`.m` extension) are being added and no build artifacts, dependencies, or temp files are present in the changes, the output should be empty.
+
+```
+
 ```
