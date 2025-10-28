@@ -1,11 +1,13 @@
 ```
-# Configuration files
-*.ini
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -16,29 +18,45 @@
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Environment
+.env
+.env.local
+*.env.*
 
-# Build artifacts
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
 dist/
 build/
-target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.tar.gz
+*.whl
+*.egg
+*.egg-info/
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
