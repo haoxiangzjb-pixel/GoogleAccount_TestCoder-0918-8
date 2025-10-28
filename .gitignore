@@ -1,49 +1,56 @@
 ```
-# Compiled and build artifacts
-*.js.map
-*.js.flow
-*.min.js
-dist/
-build/
+# GraphQL files
+*.graphql
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+# Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nosetests
-.pytest_cache/
-.mypy_cache/
 
 # Compressed files
 *.zip
@@ -68,8 +75,4 @@ pip-delete-this-directory.txt
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
 ```
