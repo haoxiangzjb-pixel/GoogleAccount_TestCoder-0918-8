@@ -1,10 +1,4 @@
 ```
-# Dart/Flutter SDK
-dart-sdk/
-
-# Compressed files
-*.zip
-
-# Generated data files
-data_*.dart
+# Compiled files
+*.class
 ```
