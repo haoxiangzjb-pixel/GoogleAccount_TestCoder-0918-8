@@ -1,4 +1,31 @@
 ```
-# Configuration and source files only - no build artifacts, dependencies, or temp files detected
-# No .gitignore rules needed for this project
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+*.out
 ```
