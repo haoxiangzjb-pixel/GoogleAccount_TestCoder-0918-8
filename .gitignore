@@ -1,7 +1,11 @@
 ```
-# JSON data files (likely generated/output files)
-*.json
+# Temporary files
+*.tmp
+*.log
 
-# If these are book data files that are generated, ignore them
-book_*.json
+# PowerShell artifacts
+*.ps1
+
+# Output files
+current_datetime_output.txt
 ```
