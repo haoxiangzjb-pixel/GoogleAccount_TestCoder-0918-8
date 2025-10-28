@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'GHHHLUNKST.rb' is a source code file (.rb extension) and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# XML files (build artifacts)
+*.xml
+```
