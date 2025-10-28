@@ -1,0 +1,17 @@
+# Makefile for C program compilation
+CC = gcc
+CFLAGS = -Wall -g
+
+# Default target
+all: program
+
+# Compile the program
+program: program.c
+	$(CC) $(CFLAGS) -o program program.c
+
+# Clean build artifacts
+clean:
+	rm -f program
+
+# Phony targets
+.PHONY: all clean
