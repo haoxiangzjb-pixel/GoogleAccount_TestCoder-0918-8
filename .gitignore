@@ -1,8 +1,17 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-*.xml.tmp
+# Dependencies
+.dart_tool/
+.packages
+
+# Build artifacts
+build/
+*.apk
+*.aab
+*.app
+*.exe
+*.dll
+*.so
+*.dylib
 
 # Logs
 *.log
@@ -10,28 +19,23 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+*.coverage
+htmlcov/
 
 # Compressed files
 *.zip
