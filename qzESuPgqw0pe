@@ -1,0 +1,72 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+
+# Source directory
+SRCDIR = src
+
+# Build directory
+BUILDDIR = build
+
+# Test directory
+TESTDIR = test
+
+# Source files (adjust these based on your project)
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+
+# Executable name
+TARGET = main
+
+# Test executable name
+TEST_TARGET = test_runner
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Link the executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+	@echo "Build completed successfully!"
+
+# Compile source files to object files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test: build_test
+	@echo "Running tests..."
+	./$(TEST_TARGET)
+
+# Build test executable
+build_test: $(OBJECTS)
+	@echo "Building test executable..."
+	# You may need to add test source files here
+	# For now, just compile a basic test runner
+	$(CXX) $(CXXFLAGS) $(TESTDIR)/*.cpp $(OBJECTS) -o $(TEST_TARGET)
+
+# Clean target
+clean:
+	@echo "Cleaning build files..."
+	rm -rf $(BUILDDIR)/*.o $(TARGET) $(TEST_TARGET)
+	@echo "Clean completed!"
+
+# Help target
+help:
+	@echo "Available targets:"
+	@echo "  build - Compile and link the project"
+	@echo "  test  - Run tests"
+	@echo "  clean - Remove build artifacts"
+	@echo "  help  - Show this help message"
+
+.PHONY: all build test clean help
