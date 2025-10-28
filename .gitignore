@@ -1,32 +1,28 @@
 ```
 # Compiled and build artifacts
+*.beam
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+ebin/
+_build/
 
 # Dependencies
-target/
-Cargo.lock
+deps/
+.rebar3/
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Rust-specific
-**/target/
-Cargo.lock
 ```
