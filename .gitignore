@@ -1,5 +1,8 @@
-(article_3847.tex is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
+```
+# Temporary files
+*.tmp
+tmp.*.sh
 
-```tex
-
+# Logs
+*.log
 ```
