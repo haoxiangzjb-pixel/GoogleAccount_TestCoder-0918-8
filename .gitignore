@@ -1,36 +1,31 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
+*.ex
+*.exs
+compile_info_*.ex
+compiler_info_macro.ex
+example_usage.exs
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+deps/
+_build/
+ebin/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# System files
+.DS_Store
+Thumbs.db
 ```
