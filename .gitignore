@@ -1,31 +1,32 @@
-```
-# Elixir/Mix specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-deps/
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Environment variables
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-log/
-
-# Temporary files
-tmp/
-*.tmp
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Rust-specific
+**/target/
+Cargo.lock
 ```
