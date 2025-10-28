@@ -1,0 +1,21 @@
+# Application Configuration
+title = "My Application Config"
+
+[server]
+host = "localhost"
+port = 8080
+debug = true
+
+[database]
+url = "postgresql://localhost/myapp"
+username = "myuser"
+password = "mypass"
+max_connections = 20
+
+[logging]
+level = "info"
+file = "app.log"
+
+[features]
+enable_cache = true
+cache_ttl = 3600
