@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file 'blknrjih.dart' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+*.o
+*.obj
+
+# Dependencies
+_deps/
+_rebar3/
+.erlang.cookie
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Test coverage
+.coverage
+cover/
+```
