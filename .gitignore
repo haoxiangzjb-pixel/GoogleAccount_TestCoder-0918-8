@@ -1,5 +1,6 @@
-# Assembly files
-*.asm
+```
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
 
 # Compiled and build artifacts
 *.o
@@ -9,31 +10,40 @@
 *.dll
 *.so
 *.a
-*.class
-*.pyc
-pycache/
-#Dependencies
-.venv/
-venv/
+
+# Dependencies
 node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-#Environment
-.env
-.env.local
-.env.
-#Editors
+
+# Editor/IDE files
 .vscode/
 .idea/
-#System files
+*.swp
+*.swo
+*.tmp
+
+# System files
 .DS_Store
 Thumbs.db
-#Compressed files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -56,3 +66,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
