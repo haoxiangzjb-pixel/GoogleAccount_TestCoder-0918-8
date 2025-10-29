@@ -1,7 +1,43 @@
-.error
-.env.local
+```
+# Temporary shell scripts
+*.sh.swp
+*.sh~
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Logs
 *.log
-*.tmp
-*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.so
+*.dll
+*.exe
+*.out
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
