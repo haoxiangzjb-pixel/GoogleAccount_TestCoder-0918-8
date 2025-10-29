@@ -1,1 +1,11 @@
-Nothing to output - the change list contains only a single Ruby source file (.rb) which should not be ignored.
+*.beam
+*.dump
+*.plt
+*.core
+ebin/
+_build/
+.rebar/
+.rebar3/
+erl_crash.dump
+erl_pipes/
+*.beam.*
