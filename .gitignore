@@ -1,1 +1,1 @@
-Nothing should be ignored since the added files are both `.lua` source files, which are source code files that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+Nothing needs to be added to .gitignore since the only change is adding a Python source file (.py) which should not be ignored.
