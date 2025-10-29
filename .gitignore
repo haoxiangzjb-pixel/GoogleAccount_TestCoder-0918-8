@@ -1,12 +1,16 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Virtual environments
+# Dependencies
 venv/
 .venv/
-env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
@@ -14,38 +18,32 @@ env/
 # Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Build artifacts
+build/
+dist/
+*.egg-info/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
 .coverage
 coverage/
 htmlcov/
 
-# Python cache
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Pytest cache
-.pytest_cache/
-
-# MyPy cache
-.mypy_cache/
+# Python specific
+*.py[cod]
+*$py.class
+*$pycache$*
+*.so
+.Python
 ```
