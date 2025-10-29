@@ -1,1 +1,5 @@
-Nothing should be ignored - all added files are Python source files (.py) which are legitimate code files that should be tracked in version control.
+```
+# Configuration files
+*.yaml
+*.yml
+```
