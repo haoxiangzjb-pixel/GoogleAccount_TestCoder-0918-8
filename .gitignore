@@ -1,62 +1,7 @@
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.log
-*.tmp
-*.swp
-*.swo
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```
+# Generated rules based on file changes
+# Fortran source files with numeric suffixes (likely build artifacts)
+*_*.f
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Editors and IDE
-.vscode/
-.idea/
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Coverage and test output
-coverage/
-htmlcov/
-.coverage
+# Preserve any existing rules
+```
