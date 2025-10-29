@@ -1,22 +1,27 @@
 ```
-# Temporary files
+# Lua build artifacts
+*.lua~
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
