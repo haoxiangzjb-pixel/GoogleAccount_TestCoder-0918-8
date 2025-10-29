@@ -1,11 +1,67 @@
-# XML Configuration Files
-*.xml
+```yaml
+# Kubernetes manifests
+*.yaml
+*.yml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# If this is a Kubernetes project with potential build artifacts
+dist/
+build/
+target/
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Python artifacts (if Python is used alongside)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js (if JavaScript/Node is used alongside)
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
