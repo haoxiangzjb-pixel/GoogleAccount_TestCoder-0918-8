@@ -1,56 +1,101 @@
 ```
-# Docker
-.dockerenv
-.dockerignore
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.julia/
-.zig/
-target/
-.gradle/
-
-# Build artifacts
-dist/
-build/
+# Compiled and build artifacts
 *.pyc
-*.class
+__pycache__/
 *.o
 *.obj
-*.exe
+dist/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
 *.dll
 *.so
 *.a
+*.exe
 *.out
 
-# Coverage
-coverage/
-htmlcov/
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env*/
+.env
+.env.local
+.env.*
+.Python
+*.egg-info/
+.tox/
+.nox/
 .coverage
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.pyc
+*.pyo
+*.pyd
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
+*~
+*.backup
+*.bak
+*.tmp
+*.temp
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
 # Editors
 .vscode/
 .idea/
-
-# System
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
+
+# System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.nib
+*._*
+.DS_Store?
 ```
