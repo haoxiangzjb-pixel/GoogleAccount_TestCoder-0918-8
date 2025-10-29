@@ -1,28 +1,22 @@
-```gitignore
+```
 # Compiled and build artifacts
-*.pyc
-pycache/
-*.o
-*.obj
-dist/
-build/
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
 # Dependencies
-.venv/
-venv/
-node_modules/
+.nimble/
+nimcache/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.log.*
-# Environment
-.env
-.env.local
-.env.*
+
 # Editors
 .vscode/
 .idea/
-# Original rules preserved
-*.log
 ```
