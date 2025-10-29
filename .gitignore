@@ -1,3 +1,14 @@
 ```
-*.xml
+# Compiled files
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Build directories
+build/
+dist/
 ```
