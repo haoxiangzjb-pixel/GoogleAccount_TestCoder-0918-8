@@ -1,3 +1,32 @@
 ```
+# Temporary files
+*.tmp
+*.temp
+tmp.*
 
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+.env/
 ```
