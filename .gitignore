@@ -1,10 +1,26 @@
 ```
-# Dart/Flutter SDK
-dart-sdk/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Compressed files
-*.zip
+# Dependencies
+*.a
+*.so
+*.dll
+*.exe
 
-# Generated data files
-data_*.dart
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
