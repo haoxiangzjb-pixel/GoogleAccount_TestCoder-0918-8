@@ -1,20 +1,33 @@
 ```
-# Environment files
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration files that might contain sensitive data
-*.toml
+# Editor
+.vscode/
+.idea/
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Python
 __pycache__/
@@ -22,10 +35,9 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
+env/
 venv/
 .venv/
-env/
-.ENV
 pip-log.txt
 pip-delete-this-directory.txt
 .tox/
@@ -36,37 +48,24 @@ nosetests.xml
 coverage.xml
 *.cover
 *.log
-.git/
-.mypy_cache/
 .pytest_cache/
+.mypy_cache/
 .hypothesis/
 
 # Node.js
-node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 node_modules/
 dist/
 build/
-.nyc_output
-coverage/
-*.lcov
+*.min.js
+*.min.css
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-*.out
-*.class
-*.jar
-*.war
+# Compressed files
 *.zip
-*.tar
 *.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -90,13 +89,4 @@ coverage/
 # System files
 .DS_Store
 Thumbs.db
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Network Trash Folder
-Temporary Items
-.apdisk
 ```
