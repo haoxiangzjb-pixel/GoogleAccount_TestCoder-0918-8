@@ -1,23 +1,5 @@
-# OCaml build artifacts
-*.cmo
-*.cmi
-*.cmx
-*.o
-*.a
-*.so
-*.exe
-# OCaml temporary files
-*.output
-# Build directories
-_build/
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-# Environment files
-.env
-.env.local
-.env.*
+```
+# Configuration files
+*.yml
+*.yaml
+```
