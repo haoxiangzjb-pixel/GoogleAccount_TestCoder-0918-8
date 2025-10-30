@@ -1,32 +1,15 @@
-```gitignore
-# XML files
-*.xml
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
+```
+# LaTeX build artifacts
+*.aux
 *.log
-
-# Temporary files
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Editors
-.vscode/
-.idea/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
