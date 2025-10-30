@@ -1,9 +1,42 @@
-```
-#Temp files
+```fsharp
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.pyc
+*.class
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
-
-#Julia specific
-*.jl~
+# Environment
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
+# Build and distribution
+dist/
+build/
+# System files
+.DS_Store
+Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
