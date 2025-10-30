@@ -1,47 +1,9 @@
 ```
-# Dependencies
-go.sum
-
-# Compiled binaries
-*.exe
-*.dll
-*.so
-*.a
-*.o
-*.out
-
-# Build artifacts
-build/
-dist/
-target/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python cache (if any Python files exist)
-__pycache__/
-*.pyc
-*.pyo
-.Python
+# SQL query files (auto-generated)
+*_insert_query.sql
+*insert_users*.sql
+*users_insert*.sql
+*random_users*.sql
+*user_data*.sql
+*sql_insert*.sql
 ```
