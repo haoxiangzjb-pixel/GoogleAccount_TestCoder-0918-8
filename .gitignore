@@ -1,7 +1,61 @@
 ```
-# Generated rules based on file changes
-# Fortran source files with numeric suffixes (likely build artifacts)
-*_*.f
+# Compiled files
+*.csproj.user
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.log
+*.ilk
+*.pdb
+*.iobj
+*.ipdb
+*.tlog
+*.exp
+*.lib
+*.dll
+*.exe
 
-# Preserve any existing rules
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Dd]epends/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code files
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
 ```
