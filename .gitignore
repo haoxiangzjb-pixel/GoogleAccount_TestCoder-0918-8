@@ -1,4 +1,26 @@
-# This project contains only source and documentation files.
-# No build artifacts, dependencies, or temp files detected.
-# Therefore, .gitignore is empty.
-# (No ignores needed)
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+.julia/
+.JuliaProject.toml
+.JuliaManifest.toml
+# Build artifacts
+build/
+dist/
+# Dependencies
+.julia/
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+# Logs
+*.log
+```
