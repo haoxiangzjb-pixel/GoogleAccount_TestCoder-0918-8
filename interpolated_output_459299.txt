@@ -1,0 +1,4 @@
+Message: Welcome to Groovy version 5.0.2 demonstrating string interpolation!
+Description: This script showcases how Groovy handles string interpolation with variable values.
+Date: Thu Oct 30 18:05:39 UTC 2025
+Random number: 459299
