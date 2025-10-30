@@ -1,15 +1,17 @@
 ```
-# Assembly build artifacts
+# Compiled and build artifacts
+*.mex*
 *.o
 *.obj
 *.out
 
-# Temporary files
+# Dependencies
+.m/.*.mex*
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Logs
-*.log
 
 # Editors
 .vscode/
