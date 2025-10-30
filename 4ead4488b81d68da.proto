@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+package grpc.example;
+
+// Serviço de exemplo para demonstração
+service ExampleService {
+  // Método para obter informações de um usuário
+  rpc GetUser (GetUserRequest) returns (GetUserResponse);
+  // Método para criar um novo usuário
+  rpc CreateUser (CreateUserRequest) returns (CreateUserResponse);
+  // Método para listar usuários
+  rpc ListUsers (ListUsersRequest) returns (ListUsersResponse);
+}
+
+// Mensagens para GetUser
+message GetUserRequest {
+  int32 user_id = 1;
+}
+
+message GetUserResponse {
+  int32 user_id = 1;
+  string name = 2;
+  string email = 3;
+}
+
+// Mensagens para CreateUser
+message CreateUserRequest {
+  string name = 1;
+  string email = 2;
+}
+
+message CreateUserResponse {
+  bool success = 1;
+  int32 user_id = 2;
+}
+
+// Mensagens para ListUsers
+message ListUsersRequest {
+  int32 page_size = 1;
+  int32 page_number = 2;
+}
+
+message ListUsersResponse {
+  repeated GetUserResponse users = 1;
+  int32 total_count = 2;
+}
