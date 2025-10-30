@@ -1,51 +1,63 @@
 ```
-# Compiled and build artifacts
-*.js.map
-*.js.flow
-*.min.js
-dist/
-build/
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+**/target/
+**/build/
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
+**/logs/
+**/log/
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Dependencies
+node_modules/
+**/node_modules/
+venv/
+.venv/
+**/venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.egg-info/
+**/*.egg-info/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
+*.coverage
 
-# Python
-__pycache__/
+# Build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nosetests
-.pytest_cache/
-.mypy_cache/
-
-# Compressed files
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+dist/
+**/dist/
+**/build/
+*.tar.gz
 *.zip
 *.gz
 *.tar
@@ -64,12 +76,4 @@ pip-delete-this-directory.txt
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
 ```
