@@ -1,16 +1,15 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.o.adb
-*.ali.adb
+*.beam
+*.app
+*.ez
+ebin/
+_build/
+deps/
 
 # Dependencies
-*.lib
-*.a
-*.so
-*.dll
+rebar3/
+.erlang.cookie
 
 # Logs and temp files
 *.log
@@ -21,11 +20,8 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Build directories
-build/
-obj/
+# Environment
+.env
+.env.local
+*.env.*
 ```
