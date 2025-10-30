@@ -1,7 +1,1 @@
-```
-# Log files
-*.log
-
-# Process output files
-processes_*.txt
-```
+Nothing to output - the change list contains only a source code file (.adb) which should not be ignored.
