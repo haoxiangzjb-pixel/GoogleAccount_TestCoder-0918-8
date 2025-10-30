@@ -1,11 +1,4 @@
-```
-# Swap result files
-swap_result_*.txt
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+```toml
+# Configuration files with sensitive data
+*.toml
 ```
