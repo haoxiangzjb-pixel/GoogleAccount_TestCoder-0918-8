@@ -1,4 +1,1 @@
-```
-# Temporary shell scripts
-memory_check_*.sh
-```
+Nothing should be ignored based on the provided file changes, as they are only Lua source files (.lua).
