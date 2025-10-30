@@ -1,0 +1,19 @@
+Exemplo de como o programa funcionaria:
+
+1. O usuário executa o programa:
+   $ runhaskell random_file_writer.hs
+
+2. O programa exibe a mensagem:
+   Digite sua entrada (pressione Enter para finalizar):
+
+3. O usuário digita:
+   Olá, este é um teste!
+
+4. O programa gera um nome de arquivo aleatório como:
+   user_input_abcd1234ef.txt
+
+5. O programa salva a entrada do usuário nesse arquivo e exibe:
+   Entrada salva no arquivo: user_input_abcd1234ef.txt
+
+O conteúdo do arquivo gerado seria:
+Olá, este é um teste!
