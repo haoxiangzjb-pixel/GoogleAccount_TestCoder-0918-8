@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file `add_function.asm` is an assembly source file that should be tracked in version control.
+Nothing to output - the added file 'factorial_414669.ml' is a source code file (.ml extension indicates OCaml/Standard ML source code) and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
