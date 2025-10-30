@@ -1,13 +1,13 @@
 ```
-# Compiled and build artifacts
-*.class
+# Compiled files
 *.o
 *.obj
 *.out
 
 # Dependencies
-target/
-.libs/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -21,34 +21,5 @@ target/
 # Environment
 .env
 .env.local
-.env.*
-
-# Scala specific
-*.jar
-*.war
-*.class
-.libs/
-.project
-.classpath
-.settings/
-
-# Build tool directories
-project/target/
-project/project/target/
-build/
-dist/
-
-# SBT specific
-lib_managed/
-src_managed/
-target/
-.cache/
-*.lock
-
-# BSP (Build Server Protocol)
-.bsp/
-
-# Metals (Scala LSP)
-.metals/
-.out/
+*.env.*
 ```
