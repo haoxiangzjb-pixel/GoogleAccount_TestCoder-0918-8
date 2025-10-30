@@ -1,16 +1,17 @@
-```bash
-# Temporary and backup files
+```
+# Temporary/Generated files
+*.yaml
 *.tmp
-*.bak
-*.backup
-*~
 
-# Shell script backups
-*.sh.bak
-*.sh~
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
 
 # Backup files
-backup_*
-*_backup
-*_bak
+*.bak
+*~
 ```
