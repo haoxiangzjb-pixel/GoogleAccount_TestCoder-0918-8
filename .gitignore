@@ -1,13 +1,1 @@
-```
-# Compiled and build artifacts
-*.class
-target/
-
-# Dependencies
-lib/
-libs/
-
-# Maven-specific
-.mvn/
-mvn/
-```
+Nothing to output - the added file 'is_even.pl' is a source code file and should not be ignored.
