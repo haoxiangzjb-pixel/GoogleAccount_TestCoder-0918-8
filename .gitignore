@@ -1,33 +1,24 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+# Dependencies
+ebin/
+deps/
+
+# Logs and temp files
 *.log
-*.pot
+*.tmp
+*.swp
 
-# Generated files
-*.py[co]
-*$py.class
-*~
-pyc/
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
