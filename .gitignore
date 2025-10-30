@@ -1,13 +1,18 @@
 ```
 # Compiled and build artifacts
+*.mex*
 *.o
 *.obj
-*.mod
-*.out
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
 # Dependencies
-build/
-dist/
+octave-workspace
+*.mat
 
 # Logs and temp files
 *.log
@@ -17,9 +22,10 @@ dist/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
