@@ -1,3 +1,9 @@
 ```
-*.html
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfbackup
+.terraform/
+.terraform.lock.hcl
 ```
