@@ -1,9 +1,6 @@
 ```
 # Compiled and build artifacts
-*.js
-
-# Dependencies
-node_modules/
+*.pl~
 
 # Logs and temp files
 *.log
@@ -13,4 +10,9 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
