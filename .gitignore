@@ -1,1 +1,6 @@
-Nothing needs to be added to .gitignore for this change list. The file `queue.cr` is a source code file that should be tracked in version control.
+```
+*.txt
+*.tmp
+*.swp
+*.log
+```
