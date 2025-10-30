@@ -1,1 +1,38 @@
-Nothing to output - the change list contains only a source file (CounterButton.vue) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+target/
+**/target/
+.cargo/
+**/.cargo/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Rust-specific
+**/*.rs.bk
+**/*.rlib
+**/*.so
+**/*.dylib
+**/*.dSYM/
+**/Cargo.lock
+```
