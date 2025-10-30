@@ -1,1 +1,24 @@
-Nothing to ignore - the added file `email_finder.pl` is a source code file (Perl script) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
