@@ -1,1 +1,1 @@
-Nothing should be ignored since the added files are Lua source code files (.lua) which are legitimate source files that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The only added file is `serie_suma.m` which appears to be a source code file (likely MATLAB/Octave), and there are no build artifacts, dependencies, or temporary files in the changes list.
