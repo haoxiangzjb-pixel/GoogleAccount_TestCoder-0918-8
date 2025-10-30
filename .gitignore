@@ -1,15 +1,10 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.pyc
+__pycache__/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webm
 ```
