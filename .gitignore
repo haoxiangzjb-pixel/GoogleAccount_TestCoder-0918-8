@@ -1,69 +1,58 @@
 ```
+# Julia installation directory
+julia-*/
+
 # Compiled and build artifacts
+*.so
+*.so.*
+*.dll
+*.exe
 *.o
 *.obj
-*.out
+*.a
+*.lib
+*.dylib
+*.pyc
+__pycache__/
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Dependencies and build directories
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
-
-# Coverage reports
+.env.*
+build/
+dist/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
-.coverage
+*.log
+*.tmp
 
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.whl
-*.egg
-*.egg-info/
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Go specific
-*.a
+# Julia-specific build artifacts
+*.ji
+*.o
 *.so
 *.dylib
-*.exe
 *.dll
-*.out
-*.test
-*.prof
-.coverprofile
-go.mod
-go.sum
+libjulia*
+libccalltest*
 
-# Backup files
-*~
-*.bak
-*.swp
-*.swo
-
-# IDE specific
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Common compressed files
+# Compressed files
 *.zip
 *.gz
 *.tar
