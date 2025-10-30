@@ -1,8 +1,34 @@
-```bash
-# Temp files and test artifacts
-*_test_file.txt_*
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.m~
+*.mat
+*.fig
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 *.tmp
 
-# Backup files
-*backup_*
+# MATLAB specific
+*.fig
+*.mat
+*.log
 ```
