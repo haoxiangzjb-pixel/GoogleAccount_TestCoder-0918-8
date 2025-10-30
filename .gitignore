@@ -1,4 +1,4 @@
 ```
-# Assembly files that might be generated
-*.asm
+# Compiled files
+*.class
 ```
