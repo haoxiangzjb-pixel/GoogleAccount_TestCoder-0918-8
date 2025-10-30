@@ -1,0 +1,35 @@
+Sub FillCellsUsingLoop()
+    ' Declare variables
+    Dim i As Integer
+    Dim j As Integer
+    
+    ' Fill cells in a range using nested loops
+    ' Fill cells A1 to E10 with values
+    For i = 1 To 10 ' Rows
+        For j = 1 To 5 ' Columns (A to E)
+            ' Fill with a combination of row and column numbers
+            Cells(i, j).Value = "Row" & i & "_Col" & j
+        Next j
+    Next i
+    
+    ' Example of filling just column A with numbers 1 to 20
+    For i = 1 To 20
+        Cells(i, 1).Value = i
+    Next i
+    
+    ' Example of filling row 1 with letters
+    Dim letter As String
+    For i = 1 To 10
+        letter = Chr(64 + i) ' A=65, B=66, etc.
+        Cells(1, i).Value = letter
+    Next i
+    
+    ' Example of filling a specific range with random numbers
+    For i = 5 To 15 ' Rows
+        For j = 7 To 10 ' Columns (G to J)
+            Cells(i, j).Value = Int(Rnd() * 100) ' Random number between 0 and 99
+        Next j
+    Next i
+    
+    MsgBox "Cells filled successfully using loops!"
+End Sub

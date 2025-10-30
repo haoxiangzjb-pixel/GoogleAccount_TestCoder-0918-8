@@ -1,20 +1,30 @@
 ```
-# PowerShell session files
-*.ps1
+# VBA related files
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbs
 
-# Logs and temp files
-*.log
+# Backup and temporary files
 *.tmp
-*.swp
+*.bak
+*.~*
+*~
 
-# Environment
+# Log files
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # OS generated files
 .DS_Store
