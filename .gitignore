@@ -1,45 +1,4 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-venv/
-.venv/
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# System
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# JSON response files
+*.json
 ```
