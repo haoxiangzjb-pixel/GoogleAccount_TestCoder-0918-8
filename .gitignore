@@ -1,47 +1,35 @@
 ```
-# Dependencies
-go.sum
-
-# Compiled binaries
-*.exe
-*.dll
-*.so
-*.a
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
+*.obj
 *.out
 
-# Build artifacts
-build/
-dist/
-target/
-
-# Environment
+# Dependencies
+.venv/
+venv/
 .env
 .env.local
 *.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
 
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Python cache (if any Python files exist)
-__pycache__/
+# Python specific
 *.pyc
-*.pyo
-.Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
 ```
