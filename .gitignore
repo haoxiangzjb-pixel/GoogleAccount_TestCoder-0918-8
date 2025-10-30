@@ -1,18 +1,28 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Dependencies
+node_modules/
 
-# Environment files
+# Build artifacts
+node_modules/@openzeppelin/contracts/build/
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Logs
 *.log
 
-# System files
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# OS
 .DS_Store
 Thumbs.db
 
