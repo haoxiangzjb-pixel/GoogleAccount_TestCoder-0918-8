@@ -1,1 +1,31 @@
-Nothing to output - the added file 'is_even.pl' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.o
+*.obj
+
+# Dependencies
+Packages/
+.build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+```
