@@ -1,16 +1,3 @@
-```
-# Compiled and build artifacts
-*.js
+```rust
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 ```
