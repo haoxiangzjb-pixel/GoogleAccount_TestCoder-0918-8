@@ -1,5 +1,4 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# The added product_schema.graphql should be tracked in version control
-# No additional ignores needed for this change list
+# Compiled and build artifacts
+*.ex
 ```
