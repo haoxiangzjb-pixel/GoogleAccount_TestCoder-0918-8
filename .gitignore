@@ -1,4 +1,4 @@
 ```
-# Compiled and build artifacts
-*.css
+# Temporary shell scripts
+memory_check_*.sh
 ```
