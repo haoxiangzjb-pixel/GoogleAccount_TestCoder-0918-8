@@ -1,37 +1,35 @@
+```
 # Compiled and build artifacts
-*.beam
 *.o
 *.obj
-*.so
-*.a
-*.dll
-*.exe
+*.mod
+*.smod
 *.out
 
 # Dependencies
-ebin/
-deps/
-_build/
+build/
+dist/
+*.so
+*.a
+*.dylib
+*.dll
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Erlang specific
-erl_crash.dump
-*.beam
-ebin/
-.rebar/
-.rebar3/
+# Backup files
+*~
+*.bak
+*.backup
+
+# Fortran specific
+*.lst
+*.s
+*.asm
+```
