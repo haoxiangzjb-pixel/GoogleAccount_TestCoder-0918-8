@@ -1,5 +1,14 @@
-(service-config.yaml is a source/config file, so no ignores needed)
+```
+# Assembly build artifacts
+*.o
+*.obj
+*.out
 
-```yaml
+# Logs and temp files
+*.log
+*.tmp
 
+# Editors
+.vscode/
+.idea/
 ```
