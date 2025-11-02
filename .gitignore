@@ -1,4 +1,29 @@
 ```
-# Assembly files that might be generated
-*.asm
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
+DerivedData/
+build/
+*.build/
+# Dependencies
+Packages/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
