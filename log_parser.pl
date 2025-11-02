@@ -1,0 +1,130 @@
+#!/usr/bin/perl
+use strict;
+use warnings;
+use File::Basename;
+
+# 生成随机文件名
+sub generate_random_filename {
+    my $length = 8;
+    my @chars = ('a'..'z', 'A'..'Z', '0'..'9');
+    my $random_name = '';
+    for (1..$length) {
+        $random_name .= $chars[rand @chars];
+    }
+    return $random_name . '.pl';
+}
+
+# 主程序
+my $random_filename = generate_random_filename();
+
+print "请输入日志文件路径（或直接按回车使用示例日志）: ";
+chomp(my $log_file = <STDIN>);
+
+# 如果用户没有输入文件路径，则创建一个示例日志文件
+if ($log_file eq '') {
+    $log_file = '/tmp/example.log';
+    open(my $fh, '>', $log_file) or die "无法创建示例日志文件: $!";
+    print $fh "2023-01-01 10:00:01 INFO Application started\n";
+    print $fh "2023-01-01 10:00:05 ERROR Database connection failed\n";
+    print $fh "2023-01-01 10:00:10 INFO Processing data\n";
+    print $fh "2023-01-01 10:00:15 ERROR Invalid input received\n";
+    print $fh "2023-01-01 10:00:20 WARN Warning message\n";
+    print $fh "2023-01-01 10:00:25 ERROR File not found\n";
+    print $fh "2023-01-01 10:00:30 INFO Process completed\n";
+    close($fh);
+    print "已创建示例日志文件: $log_file\n";
+}
+
+# 检查日志文件是否存在
+unless (-e $log_file) {
+    die "日志文件不存在: $log_file\n";
+}
+
+# 统计错误次数
+my $error_count = 0;
+my @error_lines = ();
+
+open(my $fh, '<', $log_file) or die "无法打开日志文件: $!";
+
+while (my $line = <$fh>) {
+    chomp $line;
+    # 检查是否包含错误关键字（不区分大小写）
+    if ($line =~ /error/i) {
+        $error_count++;
+        push @error_lines, $line;
+    }
+}
+
+close($fh);
+
+# 输出统计结果
+print "日志文件: $log_file\n";
+print "错误总数: $error_count\n";
+
+if (@error_lines) {
+    print "\n错误详情:\n";
+    for my $i (0..$#error_lines) {
+        print ($i+1) . ". $error_lines[$i]\n";
+    }
+}
+
+# 创建解析脚本并保存到随机命名的文件
+my $script_content = <<'EOF';
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+# 日志解析脚本
+sub parse_log_errors {
+    my ($log_file) = @_;
+    
+    unless (-e $log_file) {
+        die "日志文件不存在: $log_file\n";
+    }
+    
+    my $error_count = 0;
+    my @error_lines = ();
+    
+    open(my $fh, '<', $log_file) or die "无法打开日志文件: $!";
+    
+    while (my $line = <$fh>) {
+        chomp $line;
+        if ($line =~ /error/i) {
+            $error_count++;
+            push @error_lines, $line;
+        }
+    }
+    
+    close($fh);
+    
+    print "日志文件: $log_file\n";
+    print "错误总数: $error_count\n";
+    
+    if (@error_lines) {
+        print "\n错误详情:\n";
+        for my $i (0..$#error_lines) {
+            print ($i+1) . ". $error_lines[$i]\n";
+        }
+    }
+    
+    return $error_count;
+}
+
+# 使用示例
+if (@ARGV) {
+    parse_log_errors($ARGV[0]);
+} else {
+    print "请提供日志文件路径作为参数\n";
+    print "用法: perl $0 <log_file_path>\n";
+}
+
+1;
+EOF
+
+# 将脚本保存到随机命名的文件中
+open(my $out_fh, '>', $random_filename) or die "无法创建输出文件: $!";
+print $out_fh $script_content;
+close($out_fh);
+
+print "\n解析脚本已保存到: $random_filename\n";
+print "该脚本可以独立运行，用法: perl $random_filename <log_file_path>\n";
