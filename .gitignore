@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (`form_handler.php` and `form_handler_fy9ssb00.php`) are PHP source files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.m
+```
