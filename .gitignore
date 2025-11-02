@@ -1,1 +1,45 @@
-Nothing should be ignored based on the provided file changes, as they only contain Python source files (.py) which are legitimate project files that should be tracked in version control.
+```
+# Build system
+Makefile_*
+
+# Temp files
+*.tmp
+*.swp
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+.pip/
+.mypy_cache/
+.pytest_cache/
+.npm/
+.yarn/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+```
