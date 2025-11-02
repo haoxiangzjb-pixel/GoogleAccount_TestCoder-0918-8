@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored since only a source code file (.java) was added without any build artifacts, dependencies, or temporary files.
