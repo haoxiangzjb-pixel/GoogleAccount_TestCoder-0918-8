@@ -1,77 +1,41 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.jar
-*.war
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-target/
-.julia/
-julia-*/
-zig*/
-.gradle/
-
-# Logs and temp files
-*.log
+```lua
+-- Lua build artifacts and temporary files
+*.luac
+.luac
+tmp/
+temp/
+build/
+dist/
 *.tmp
+*.log
+
+-- Common ignores
 *.swp
 *.swo
-*.backup
-*.bak
-Thumbs.db
 .DS_Store
+Thumbs.db
 
-# Environment files
+-- Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors and IDEs
+-- Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
-*.log
+*.sublime-project
+*.sublime-workspace
 
-# Coverage and test artifacts
+-- Python artifacts (if mixed project)
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+-- Coverage and testing
+.coverage
 coverage/
 htmlcov/
 .pytest_cache/
 .mypy_cache/
-.coverage
-.coverage.*
-.coverage*
-.coverage.data
+```
