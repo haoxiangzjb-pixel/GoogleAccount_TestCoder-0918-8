@@ -1,15 +1,118 @@
 ```
-# Configuration and deployment files
-*.yaml
-*.yml
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.jar
+*.war
+*.ear
+*.swp
+*.swo
 
-# Kubernetes/Deployment artifacts
-*.yaml
-!*.yaml
+# Build directories
+bin/
+obj/
+out/
+target/
+build/
+dist/
+release/
+debug/
+x64/
+x86/
+arm64/
+arm/
 
-# The nginx-deployment.yaml should be tracked, so no specific ignores needed for this change
+# Dependencies
+node_modules/
+vendor/
+packages/
+lib/
+deps/
+.npm/
+.yarn/
+bower_components/
+jspm_packages/
+.pip/
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+.env.
+requirements/
+poetry.lock
+Pipfile.lock
+Gemfile.lock
+Cargo.lock
+go.mod
+go.sum
+
+# IDE specific
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+Icon?
+._*
+
+# Logs
+*.log
+*.out
+*.pid
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Environment
+.env
+.env.local
+.env.
+.env.dev
+.env.development
+.env.prod
+.env.production
+.env.test
+.env.testing
+.env.staging
+.env.backup
+.env.example
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Icon?
 ```
-
-Wait, I need to reconsider. The only file added is `nginx-deployment.yaml` which is a source/config file, not a build artifact or temporary file. According to rule #6, if the change list contains only source or config files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
-
-(empty — output nothing)
