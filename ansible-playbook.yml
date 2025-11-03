@@ -1,0 +1,27 @@
+---
+- name: Define variables and save to file with random name
+  hosts: localhost
+  gather_facts: no
+  vars:
+    my_variable1: "Hello World"
+    my_variable2: "{{ 10000 | random }}"
+    my_variable3: "This is a test variable"
+  
+  tasks:
+    - name: Generate random filename
+      set_fact:
+        random_filename: "/tmp/ansible_var_file_{{ 1000000 | random }}.txt"
+    
+    - name: Save variables to file with random name
+      copy:
+        content: |
+          Variable 1: {{ my_variable1 }}
+          Variable 2: {{ my_variable2 }}
+          Variable 3: {{ my_variable3 }}
+          Random filename: {{ random_filename }}
+        dest: "{{ random_filename }}"
+        mode: '0644'
+    
+    - name: Display the random filename
+      debug:
+        msg: "Variables saved to file: {{ random_filename }}"
