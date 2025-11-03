@@ -1,17 +1,21 @@
 ```
 # Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-dist/
-build/
+*.ji
+*.o
+*.obj
+*.out
+
 # Dependencies
-node_modules/
+.julia/
+*.jl.cov
+*.jl.info
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Editors
-.vscode/
-.idea/
+.julia/config/
+.julia/logs/
 ```
