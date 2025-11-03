@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added file `i19zygcp60.swift` is a source code file that should be tracked in version control.
+```
+*.f
+```
