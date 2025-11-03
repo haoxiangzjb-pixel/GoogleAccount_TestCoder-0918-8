@@ -1,7 +1,5 @@
-```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+(numbers_loop.f90 is a source code file, so no ignores needed)
+
+```text
+
 ```
