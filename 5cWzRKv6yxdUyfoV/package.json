@@ -1,0 +1,28 @@
+{
+  "name": "angular-module-example",
+  "version": "1.0.0",
+  "description": "An Angular module with components and services",
+  "main": "dist/app.module.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no tests specified\" && exit 1"
+  },
+  "keywords": [
+    "angular",
+    "module",
+    "component",
+    "service"
+  ],
+  "author": "Generated",
+  "license": "MIT",
+  "dependencies": {
+    "@angular/core": "^17.0.0",
+    "@angular/common": "^17.0.0",
+    "@angular/compiler": "^17.0.0",
+    "@angular/platform-browser": "^17.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
