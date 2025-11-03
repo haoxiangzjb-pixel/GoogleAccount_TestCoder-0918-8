@@ -1,32 +1,56 @@
 ```
-# Kubernetes/YAML related
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
 
-# If this is a Kubernetes project with builds
-build/
-dist/
-target/
+# OCaml build directories
+_dune/
+_build/
+*.install
+.opam/
 
-# Common temp files
-*.tmp
+# Dependencies
+.opam/
+esy.lock/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Editor files
+# Editors
 .vscode/
 .idea/
 *.swp
+*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Dependencies (if any build tools are involved)
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Coverage and testing
+_coverage/
+_coverage_report/
+*.coverage
+coverage/
+htmlcov/
+
+# Distribution and packaging
+dist/
+build/
+*.tar.gz
+*.zip
 ```
