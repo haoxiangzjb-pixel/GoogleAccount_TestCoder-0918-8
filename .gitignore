@@ -1,4 +1,5 @@
 ```
-# XML files
-*.xml
+# Kubernetes/Ingress files
+*.yaml
+*.yml
 ```
