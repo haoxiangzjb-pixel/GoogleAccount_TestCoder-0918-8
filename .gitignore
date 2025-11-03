@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-_build/
-# Dependencies
-deps/
-_rebar/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The modified file `get_processes.ps1` is a PowerShell script file and should not be ignored.

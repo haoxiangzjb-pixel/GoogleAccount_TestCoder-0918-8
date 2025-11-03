@@ -1,12 +1,10 @@
-# PowerShell script to get processes and save to a file with a random name
+# PowerShell script to get list of processes and save to a file with random name
 
-# Get the list of all processes
-$processes = Get-Process
+# Generate a random filename
+$randomName = "processes_" + (Get-Random -Maximum 99999) + ".txt"
+$filePath = Join-Path $PWD $randomName
 
-# Generate a random file name with .csv extension
-$randomFileName = [System.IO.Path]::GetRandomFileName() + ".csv"
+# Get the list of processes and export to the file
+Get-Process | Out-File -FilePath $filePath
 
-# Export the processes to the CSV file
-$processes | Export-Csv -Path $randomFileName -NoTypeInformation
-
-Write-Output "Process list exported to $randomFileName"
+Write-Output "Process list saved to: $filePath"
