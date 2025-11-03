@@ -1,29 +1,5 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-
-# Dependencies
-.julia/
-*.jl.c
-*.jl.so
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+formatted_name_892481.txt
+*.nimble
+nimcache/
 ```
