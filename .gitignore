@@ -1,7 +1,55 @@
 ```
-# SQL query files (if they contain sensitive data or are auto-generated)
-*.sql
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+*.out
 
-# If the SQL file is sensitive/temporary, you might want to be more specific
-# users_query_*.sql
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.npm/
+.yarn/
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Distribution artifacts
+dist/
+build/
+target/
+.gradle/
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
 ```
