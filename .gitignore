@@ -1,31 +1,47 @@
 ```
-# Elixir/Mix specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-deps/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Environment variables
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-log/
-
-# Temporary files
-tmp/
-*.tmp
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Archives
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
