@@ -1,1 +1,24 @@
-reactive!!!
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+
+# Dependencies
+cpan/
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
