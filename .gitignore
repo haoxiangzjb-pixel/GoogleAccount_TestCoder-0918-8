@@ -1,1 +1,6 @@
-Nothing should be ignored in this case. The added file 'kW8OZ7MZNA.jl' appears to be a Julia source code file, which should be tracked in the repository. Since there are no build artifacts, dependencies, or temporary files in the changes, no .gitignore rules are needed.
+```
+# GraphQL schema files are source code - don't ignore them
+# Only ignore build artifacts, dependencies, and temp files if present
+# Since only product_schema.graphql was added (a source file), no ignores needed
+
+```
