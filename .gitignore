@@ -1,2 +1,27 @@
 ```
+# Compiled and build artifacts
+*.rs.bk
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Dependencies
+target/
+.cargo/
+.cargo-lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Rust-specific
+**/*.rs.bk
 ```
