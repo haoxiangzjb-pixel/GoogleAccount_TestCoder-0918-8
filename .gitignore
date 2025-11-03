@@ -1,4 +1,40 @@
 ```
-# Configuration files
-*.hcl
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Build directories
+build/
+_dist/
+
+# Editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
