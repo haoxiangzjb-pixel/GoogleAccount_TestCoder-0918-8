@@ -1,36 +1,56 @@
 ```
-# Compiled and build artifacts
+# Executables and build artifacts
+enum_match_example
+*.exe
+*.dll
+*.so
 *.o
 *.obj
-*.ali
-obj/
-*.so
-*.dll
-*.exe
 *.out
+*.class
 
-# Dependencies
-*.gpr
-*.adp
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment and dependency files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build directories
-build/
-dist/
-target/
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
 
-# Environment
-.env
-.env.local
-*.env.*
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
