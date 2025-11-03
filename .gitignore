@@ -1,5 +1,4 @@
-(numbers_loop.f90 is a source code file, so no ignores are needed)
-
-```text
-
+```
+# Logs and temp files
+*.log
 ```
