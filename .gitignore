@@ -1,1 +1,15 @@
-(tasks_abc123.md)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.f90~
+# Dependencies
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
