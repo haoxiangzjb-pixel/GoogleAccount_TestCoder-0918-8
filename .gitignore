@@ -1,1 +1,3 @@
-Nothing should be ignored in this case, as only a single Elixir source file (.ex) was added without any build artifacts, dependencies, or temporary files.
+(example_config.ini is not ignored as it's a config file, random_name.txt and znlmtjliid.ini are not ignored as they appear to be regular text/config files)
+
+(empty - no build artifacts, dependencies, or temp files detected that need ignoring)
