@@ -1,0 +1,30 @@
+```swift
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# Swift
+*.swiftdoc
+*.swiftmodule
+*.swo
+*.swp
+
+# Build
+build/
+*.app
+*.ipa
+*.dSYM/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+Pods/
+Carthage/
+.swiftlint.yml
+```
