@@ -1,4 +1,3 @@
-```
-# CI/CD
-.github/
-```
+(check_even_185fcf8c.sh is a shell script, which is source code, so it should not be added to .gitignore)
+
+Nothing should be ignored.
