@@ -1,0 +1,6 @@
+```
+# GraphQL schema files
+*.graphql
+
+# Preserve any existing rules
+```
