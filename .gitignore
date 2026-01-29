@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The Jenkinsfile is a source/config file that should be tracked in version control.
+```
+# Compressed archives
+*.tar.xz
+*.xz
+
+# Zig installation directory
+zig-linux-x86_64-0.13.0/
+
+```
