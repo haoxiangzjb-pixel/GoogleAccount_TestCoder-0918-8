@@ -1,3 +1,9 @@
-# Puppet-related ignores
-**/*.pp.bak
-**/*.pp~
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+
+# Temporary files
+*.tmp
+
+# Logs
+*.log
