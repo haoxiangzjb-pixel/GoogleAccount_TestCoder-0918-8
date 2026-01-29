@@ -1,4 +1,4 @@
 ```
-# CI/CD
-.github/
+# Compiled and build artifacts
+*.cr
 ```
