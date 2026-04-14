@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-```
+Nothing needs to be added to .gitignore since only a Python source file (.py) was added and there are no build artifacts, dependencies, or temporary files in the changes.
