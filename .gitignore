@@ -1,32 +1,7 @@
 ```
-# Configuration management artifacts
-*.pp
-
-# Temporary and cache files
-*.tmp
-*.temp
-*.cache
-
-# Logs
-*.log
-
-# Environment and local configuration
-.env
-.env.local
-.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build and distribution directories
-build/
-dist/
-target/
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
 ```
