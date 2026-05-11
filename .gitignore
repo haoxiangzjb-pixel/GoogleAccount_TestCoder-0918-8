@@ -1,49 +1,67 @@
-```
-# Configuration files
-*.yml
-*.yaml
+```gitignore
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Environment variables
-.env
-.env.local
-*.env.*
+# Generated output files
+output_*.py
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dependencies
+node_modules/
+pip-wheel-metadata/
+*.egg-info/
 
 # Logs
 *.log
 
 # Temporary files
 *.tmp
-*.temp
+*.swp
+*~
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env/
-pip-log.txt
-pip-selfcheck.json
-
-# Build outputs
-dist/
-build/
-*.egg-info/
+# Coverage reports
 .coverage
 htmlcov/
 coverage/
-.mypy_cache/
+
+# IDE specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Local configuration
+.env
+.env.local
+*.env.*
+
+# Build outputs
+build/
+dist/
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Testing
 .pytest_cache/
-.tox/
-nosetests.xml
+.mypy_cache/
+.hypothesis/
+
+# Distribution / packaging
+*.tar.gz
+*.whl
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
 ```
