@@ -1,0 +1,35 @@
+# Конфигурация приложения
+
+[app]
+name = "MyApplication"
+version = "1.0.0"
+debug = false
+log_level = "info"
+
+[server]
+host = "0.0.0.0"
+port = 8080
+timeout = 30
+
+[database]
+driver = "postgresql"
+host = "localhost"
+port = 5432
+name = "mydb"
+user = "admin"
+password = "secret"
+max_connections = 10
+
+[cache]
+enabled = true
+ttl = 3600
+
+[cache.redis]
+host = "127.0.0.1"
+port = 6379
+db = 0
+
+[features]
+enable_auth = true
+enable_api = true
+enable_dashboard = false
