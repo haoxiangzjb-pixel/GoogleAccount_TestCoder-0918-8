@@ -1,0 +1,33 @@
+/* Стилизация кнопки с тенью */
+.shadow-button {
+  background-color: #4CAF50; /* Зеленый фон */
+  color: white; /* Белый текст */
+  border: none; /* Убираем границу */
+  padding: 15px 32px; /* Внутренние отступы */
+  text-align: center; /* Центрирование текста */
+  text-decoration: none; /* Убираем подчеркивание */
+  display: inline-block; /* Строчно-блочный элемент */
+  font-size: 16px; /* Размер шрифта */
+  margin: 4px 2px; /* Внешние отступы */
+  cursor: pointer; /* Курсор в виде руки */
+  border-radius: 8px; /* Скругленные углы */
+  
+  /* Тень: смещение по X, смещение по Y, размытие, цвет */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  
+  /* Плавный переход для эффектов */
+  transition: all 0.3s ease;
+}
+
+/* Эффект при наведении курсора */
+.shadow-button:hover {
+  background-color: #45a049; /* Темнее фон */
+  transform: translateY(-2px); /* Легкий подъем кнопки */
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.4); /* Увеличенная тень */
+}
+
+/* Эффект при нажатии */
+.shadow-button:active {
+  transform: translateY(1px); /* Возврат кнопки */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Уменьшенная тень */
+}
