@@ -1,0 +1,39 @@
+# Makefile com dependências entre alvos
+
+# Variáveis
+CC = gcc
+CFLAGS = -Wall -g
+TARGET = programa
+OBJ = main.o utils.o helper.o
+
+# Alvo padrão
+all: $(TARGET)
+
+# O executável depende dos arquivos objeto
+$(TARGET): $(OBJ)
+	$(CC) $(CFLAGS) -o $(TARGET) $(OBJ)
+
+# Cada arquivo objeto depende do seu respectivo .c e do header comum
+main.o: main.c utils.h
+	$(CC) $(CFLAGS) -c main.c
+
+utils.o: utils.c utils.h
+	$(CC) $(CFLAGS) -c utils.c
+
+helper.o: helper.c utils.h helper.h
+	$(CC) $(CFLAGS) -c helper.c
+
+# Alvo para limpar os arquivos gerados
+clean:
+	rm -f $(OBJ) $(TARGET)
+
+# Alvo para recompilar tudo
+rebuild: clean all
+
+# Alvo de instalação (exemplo)
+install: $(TARGET)
+	cp $(TARGET) /usr/local/bin/
+
+# Dependência: install depende de TARGET, que depende dos OBJ
+
+.PHONY: all clean rebuild install
