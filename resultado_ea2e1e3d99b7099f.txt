@@ -1,0 +1,9 @@
+=== Resultados dos Processos Concorrentes ===
+Gerado em: 2026-05-11 16:40:21.949992Z
+--------------------------------------------------
+1. Processo 2 completado após 229ms - PID: #PID<0.104.0>
+2. Processo 5 completado após 398ms - PID: #PID<0.107.0>
+3. Processo 4 completado após 925ms - PID: #PID<0.106.0>
+4. Processo 3 completado após 960ms - PID: #PID<0.105.0>
+5. Processo 1 completado após 987ms - PID: #PID<0.103.0>
+--------------------------------------------------
