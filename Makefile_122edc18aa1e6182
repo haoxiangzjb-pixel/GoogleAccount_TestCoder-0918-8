@@ -1,0 +1,44 @@
+# C++ Makefile with build, test, and clean targets
+
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -g
+
+# Source files
+SRCS = $(wildcard *.cpp)
+OBJS = $(SRCS:.cpp=.o)
+
+# Test source files (files matching *test*.cpp)
+TEST_SRCS = $(wildcard *test*.cpp)
+TEST_OBJS = $(TEST_SRCS:.cpp=.o)
+TEST_EXES = $(TEST_SRCS:.cpp=)
+
+# Main executable
+TARGET = main
+
+.PHONY: build test clean all
+
+all: build
+
+# Build target: compile all source files and link into executable
+build: $(OBJS)
+	$(CXX) $(CXXFLAGS) -o $(TARGET) $(OBJS)
+
+# Compile .cpp files to .o files
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target: build and run test executables
+test: $(TEST_EXES)
+	@echo "Running tests..."
+	@for test in $(TEST_EXES); do \
+		echo "Running $$test..."; \
+		./$$test || exit 1; \
+	done
+
+# Build test executables
+$(TEST_EXES): %: %.o
+	$(CXX) $(CXXFLAGS) -o $@ $<
+
+# Clean target: remove object files and executables
+clean:
+	rm -f $(OBJS) $(TEST_EXES) $(TARGET)
