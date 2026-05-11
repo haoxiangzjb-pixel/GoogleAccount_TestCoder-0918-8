@@ -1,61 +1,36 @@
 ```
-# Python
+# Compiled Python files
+*.pyc
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
 
-# Environment
+# Protobuf generated files
+*.pb.go
+*.pb.py
+*_pb2.py
+*_pb2_grpc.py
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# IDE
+# Logs
+*.log
+
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Logs
-*.log
+# Build artifacts
+dist/
+build/
+target/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-
-# Distribution / packaging
-.Python
-env/
+# Dependencies
+node_modules/
 venv/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.floo/
-.flooignore
-
-# JSON temp files
-*.json.swp
-*.json~
 ```
