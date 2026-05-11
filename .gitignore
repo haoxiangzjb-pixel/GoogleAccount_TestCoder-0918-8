@@ -1,1 +1,82 @@
-Nothing needs to be added to .gitignore since only a Vue component file (.vue) was added, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files were detected in the changes.
+```
+# Compiled and binary files
+*.o
+*.obj
+*.mod
+*.exe
+
+# Dependencies and build directories
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Fortran specific
+*.mod
+*.smod
+*.f90~
+*.f90.swp
+
+# Backup and swap files
+*~
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+.dist-info/
+*.egg-info/
+*.whl
+*.zip
+*.tar.gz
+*.tar.bz2
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# IDE specific
+.vs/
+.idea/
+*.swp
+*.swo
+
+# Local configuration
+config/local.*
+!config/default.*
+
+# Secrets and credentials
+secrets/
+credentials.json
+*.key
+*.pem
+*.crt
+*.cert
+```
