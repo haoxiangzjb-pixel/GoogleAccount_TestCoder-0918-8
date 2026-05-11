@@ -1,0 +1,17 @@
+# Configuración del servidor en TOML
+
+[server]
+host = "localhost"
+puerto = 8080
+debug = true
+max_conexiones = 100
+
+[database]
+url = "postgresql://usuario:password@localhost:5432/mibase"
+pool_size = 10
+timeout = 30
+
+[logging]
+nivel = "info"
+archivo = "/var/log/servidor.log"
+rotacion = "diaria"
