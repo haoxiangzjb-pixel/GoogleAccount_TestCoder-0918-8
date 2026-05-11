@@ -1,10 +1,8 @@
-```
+```rust
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.rs.bk
 *.o
 *.obj
-*.class
 *.exe
 *.dll
 *.so
@@ -12,40 +10,32 @@ __pycache__/
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
 target/
-
-# Python caches
-.mypy_cache/
-.pytest_cache/
-.coverage
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
+.coverage
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
 
 # Compressed files
 *.zip
