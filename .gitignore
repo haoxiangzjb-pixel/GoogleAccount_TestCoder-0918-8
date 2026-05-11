@@ -1,4 +1,6 @@
 ```
-# Generated/compiled files
-*.json
+# R-specific build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
 ```
