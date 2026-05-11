@@ -1,4 +1,20 @@
 ```
-# Backup files
-*.backup_*
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Temporary filtered data files
+filtered_data_*.py
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
 ```
