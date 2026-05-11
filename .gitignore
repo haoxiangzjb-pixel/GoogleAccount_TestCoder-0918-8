@@ -1,23 +1,11 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.log
 
 # Editors
-.vscode/
-.idea/
+.viminfo
 ```
