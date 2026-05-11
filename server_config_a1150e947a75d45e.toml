@@ -1,0 +1,13 @@
+[server]
+host = "localhost"
+port = 8080
+debug = true
+
+[database]
+url = "postgres://user:pass@localhost/dbname"
+pool_size = 10
+timeout = 30
+
+[logging]
+level = "info"
+file = "/var/log/server.log"
