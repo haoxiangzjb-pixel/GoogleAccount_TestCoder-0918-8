@@ -1,0 +1,57 @@
+syntax = "proto3";
+
+package example;
+
+// Serviço de exemplo demonstrando diferentes tipos de RPCs
+service ExampleService {
+  // RPC unário: uma requisição, uma resposta
+  rpc SayHello(HelloRequest) returns (HelloResponse);
+
+  // Streaming do servidor: uma requisição, múltiplas respostas
+  rpc StreamMessages(StreamRequest) returns (stream Message);
+
+  // Streaming do cliente: múltiplas requisições, uma resposta
+  rpc SendData(stream DataItem) returns (Summary);
+
+  // Streaming bidirecional: múltiplas requisições, múltiplas respostas
+  rpc Chat(stream ChatMessage) returns (stream ChatMessage);
+}
+
+// Mensagens para o RPC unário
+message HelloRequest {
+  string name = 1;
+}
+
+message HelloResponse {
+  string message = 1;
+}
+
+// Mensagens para streaming do servidor
+message StreamRequest {
+  int32 count = 1;
+  string prefix = 2;
+}
+
+message Message {
+  int32 index = 1;
+  string content = 2;
+}
+
+// Mensagens para streaming do cliente
+message DataItem {
+  int32 value = 1;
+  string label = 2;
+}
+
+message Summary {
+  int32 total = 1;
+  int32 count = 2;
+  double average = 3;
+}
+
+// Mensagens para streaming bidirecional
+message ChatMessage {
+  string user = 1;
+  string text = 2;
+  int64 timestamp = 3;
+}
