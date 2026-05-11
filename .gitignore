@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is a Vue component file (.vue), which is source code and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes.
+Nothing needs to be added to .gitignore since only Python source files (.py) were added and no build artifacts, dependencies, or temporary files are present in the changes.
