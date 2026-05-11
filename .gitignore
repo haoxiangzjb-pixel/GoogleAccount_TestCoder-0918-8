@@ -1,36 +1,10 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# PowerShell temporary files
+*.ps1
 
-# Protobuf generated files
-*.pb.go
-*.pb.py
-*_pb2.py
-*_pb2_grpc.py
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Temp files
+*.tmp
 
 # Logs
 *.log
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
 ```
