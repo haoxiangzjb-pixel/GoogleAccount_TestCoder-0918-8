@@ -1,3 +1,36 @@
-Since there are no added, deleted, or modified files listed that require ignoring (only the .gitignore file itself is modified), and no build artifacts, dependencies, or temporary files are present in the change list, the optimized .gitignore remains empty.
+```
+# Kotlin compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+*.kotlin_builtins
 
-No output is needed.
+# Build system directories
+.gradle/
+build/
+out/
+
+# Dependencies
+.libs/
+lib/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+```
