@@ -1,4 +1,33 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.plc
+*.plx
+*.plo
+
+# Dependencies
+cpan/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Backup files
+*~
+*.bak
+*.orig
+
+# OS specific
+.DS_Store
+Thumbs.db
 ```
