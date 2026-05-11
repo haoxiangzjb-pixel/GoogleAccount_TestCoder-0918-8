@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OrdenCompra>
+    <Numero>OC-2024-001</Numero>
+    <Fecha>2024-01-15</Fecha>
+    <Proveedor>
+        <Nombre>Suministros Industriales S.A.</Nombre>
+        <RFC>SIN950101ABC</RFC>
+        <Direccion>Av. Industrial 123, Ciudad de México</Direccion>
+    </Proveedor>
+    <Cliente>
+        <Nombre>Empresa Cliente Ltda.</Nombre>
+        <RFC>ECL900505XYZ</RFC>
+    </Cliente>
+    <Items>
+        <Item>
+            <Codigo>PROD-001</Codigo>
+            <Descripcion>Tornillos de acero 10mm</Descripcion>
+            <Cantidad>500</Cantidad>
+            <PrecioUnitario>0.50</PrecioUnitario>
+            <Total>250.00</Total>
+        </Item>
+        <Item>
+            <Codigo>PROD-002</Codigo>
+            <Descripcion>Tuercas hexagonales 10mm</Descripcion>
+            <Cantidad>500</Cantidad>
+            <PrecioUnitario>0.30</PrecioUnitario>
+            <Total>150.00</Total>
+        </Item>
+    </Items>
+    <Subtotal>400.00</Subtotal>
+    <IVA>64.00</IVA>
+    <Total>464.00</Total>
+    <Moneda>MXN</Moneda>
+    <Condiciones>Pago a 30 días</Condiciones>
+</OrdenCompra>
