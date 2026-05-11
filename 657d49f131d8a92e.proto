@@ -1,0 +1,59 @@
+syntax = "proto3";
+
+package example;
+
+// Serviço de exemplo para demonstração gRPC
+service ExampleService {
+  // RPC unário: envia uma mensagem e recebe uma resposta
+  rpc SayHello (HelloRequest) returns (HelloResponse);
+  
+  // RPC de streaming do servidor: envia múltiplas respostas
+  rpc StreamMessages (StreamRequest) returns (stream Message);
+  
+  // RPC de streaming do cliente: envia múltiplas requisições
+  rpc SendData (stream DataItem) returns (Summary);
+  
+  // RPC bidirecional: streaming em ambas as direções
+  rpc Chat (stream ChatMessage) returns (stream ChatMessage);
+}
+
+// Mensagem de requisição para SayHello
+message HelloRequest {
+  string name = 1;
+}
+
+// Mensagem de resposta para SayHello
+message HelloResponse {
+  string greeting = 1;
+}
+
+// Mensagem de requisição para streaming
+message StreamRequest {
+  int32 count = 1;
+  string prefix = 2;
+}
+
+// Mensagem genérica para streaming
+message Message {
+  string content = 1;
+  int64 timestamp = 2;
+}
+
+// Item de dados para streaming do cliente
+message DataItem {
+  string value = 1;
+  int32 priority = 2;
+}
+
+// Resumo dos dados recebidos
+message Summary {
+  int32 total_items = 1;
+  string status = 2;
+}
+
+// Mensagem para chat bidirecional
+message ChatMessage {
+  string user = 1;
+  string text = 2;
+  int64 timestamp = 3;
+}
